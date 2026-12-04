@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "market": "Overseas",
   "hottest_sub": "Specialty Chemicals",
   "part1": {
@@ -7,18 +7,18 @@
       {
         "sub_industry": "Specialty Chemicals",
         "n": 4,
-        "pct_high_250": 0.993,
+        "pct_high_250": 0.976,
         "breadth_250": 100.0,
-        "breadth_60": 100.0,
-        "amt_surge": 1.056,
-        "amt_rank": 0.294,
-        "amt_1d_yi": 12.28,
-        "amt_5d_yi": 16.36,
-        "share_1d": 0.38,
-        "share_5d": 0.5,
+        "breadth_60": 50.0,
+        "amt_surge": 1.046,
+        "amt_rank": 0.293,
+        "amt_1d_yi": 13.58,
+        "amt_5d_yi": 16.62,
+        "share_1d": 0.41,
+        "share_5d": 0.51,
         "share5_pctile200": 84.5,
-        "ret_60": 0.12,
-        "composite": 2.051,
+        "ret_60": 0.104,
+        "composite": 1.756,
         "sector": "Mat"
       },
       {
@@ -27,32 +27,32 @@
         "pct_high_250": 0.934,
         "breadth_250": 66.667,
         "breadth_60": 66.667,
-        "amt_surge": 1.025,
-        "amt_rank": 0.745,
-        "amt_1d_yi": 46.94,
-        "amt_5d_yi": 56.84,
-        "share_1d": 1.46,
-        "share_5d": 1.74,
-        "share5_pctile200": 88.5,
+        "amt_surge": 1.026,
+        "amt_rank": 0.746,
+        "amt_1d_yi": 47.48,
+        "amt_5d_yi": 56.95,
+        "share_1d": 1.44,
+        "share_5d": 1.73,
+        "share5_pctile200": 88.0,
         "ret_60": 0.109,
-        "composite": 1.529,
+        "composite": 1.598,
         "sector": "Financials"
       },
       {
         "sub_industry": "Drug Mfr - General",
         "n": 17,
-        "pct_high_250": 0.909,
+        "pct_high_250": 0.91,
         "breadth_250": 41.176,
         "breadth_60": 47.059,
-        "amt_surge": 1.08,
-        "amt_rank": 0.481,
-        "amt_1d_yi": 118.18,
-        "amt_5d_yi": 165.03,
+        "amt_surge": 1.071,
+        "amt_rank": 0.482,
+        "amt_1d_yi": 121.08,
+        "amt_5d_yi": 165.83,
         "share_1d": 3.67,
         "share_5d": 5.05,
-        "share5_pctile200": 98.5,
-        "ret_60": 0.107,
-        "composite": 1.332,
+        "share5_pctile200": 99.5,
+        "ret_60": 0.108,
+        "composite": 1.369,
         "sector": "Health Care"
       },
       {
@@ -61,15 +61,15 @@
         "pct_high_250": 0.795,
         "breadth_250": 37.5,
         "breadth_60": 25.0,
-        "amt_surge": 1.18,
-        "amt_rank": 0.846,
-        "amt_1d_yi": 362.46,
-        "amt_5d_yi": 311.75,
+        "amt_surge": 1.181,
+        "amt_rank": 0.844,
+        "amt_1d_yi": 370.86,
+        "amt_5d_yi": 313.35,
         "share_1d": 11.24,
-        "share_5d": 9.55,
-        "share5_pctile200": 67.5,
+        "share_5d": 9.54,
+        "share5_pctile200": 68.5,
         "ret_60": 0.103,
-        "composite": 0.892,
+        "composite": 0.912,
         "sector": "Info Tech"
       },
       {
@@ -79,31 +79,31 @@
         "breadth_250": 14.286,
         "breadth_60": 14.286,
         "amt_surge": 1.196,
-        "amt_rank": 0.405,
-        "amt_1d_yi": 42.7,
+        "amt_rank": 0.402,
+        "amt_1d_yi": 42.96,
         "amt_5d_yi": 57.15,
-        "share_1d": 1.32,
-        "share_5d": 1.75,
+        "share_1d": 1.3,
+        "share_5d": 1.74,
         "share5_pctile200": 89.5,
         "ret_60": 0.103,
-        "composite": 0.876,
+        "composite": 0.854,
         "sector": "Health Care"
       },
       {
         "sub_industry": "Conglomerates",
         "n": 8,
-        "pct_high_250": 0.856,
+        "pct_high_250": 0.842,
         "breadth_250": 25.0,
         "breadth_60": 25.0,
-        "amt_surge": 1.004,
+        "amt_surge": 0.969,
         "amt_rank": 0.19,
-        "amt_1d_yi": 13.12,
-        "amt_5d_yi": 13.09,
-        "share_1d": 0.41,
+        "amt_1d_yi": 11.15,
+        "amt_5d_yi": 13.21,
+        "share_1d": 0.34,
         "share_5d": 0.4,
-        "share5_pctile200": 65.5,
-        "ret_60": -0.007,
-        "composite": 0.46,
+        "share5_pctile200": 76.5,
+        "ret_60": -0.042,
+        "composite": 0.519,
         "sector": "Industrials"
       },
       {
@@ -112,32 +112,32 @@
         "pct_high_250": 0.829,
         "breadth_250": 33.333,
         "breadth_60": 0.0,
-        "amt_surge": 1.128,
+        "amt_surge": 1.131,
         "amt_rank": 0.464,
-        "amt_1d_yi": 17.36,
-        "amt_5d_yi": 19.65,
-        "share_1d": 0.54,
-        "share_5d": 0.6,
-        "share5_pctile200": 54.0,
+        "amt_1d_yi": 20.07,
+        "amt_5d_yi": 20.18,
+        "share_1d": 0.61,
+        "share_5d": 0.61,
+        "share5_pctile200": 58.0,
         "ret_60": 0.069,
-        "composite": 0.452,
+        "composite": 0.467,
         "sector": "Health Care"
       },
       {
         "sub_industry": "Oil & Gas Refg & Mktg",
         "n": 4,
-        "pct_high_250": 0.812,
+        "pct_high_250": 0.807,
         "breadth_250": 0.0,
         "breadth_60": 0.0,
-        "amt_surge": 1.27,
-        "amt_rank": 0.454,
-        "amt_1d_yi": 19.75,
-        "amt_5d_yi": 25.71,
-        "share_1d": 0.61,
-        "share_5d": 0.79,
-        "share5_pctile200": 67.0,
-        "ret_60": -0.053,
-        "composite": 0.292,
+        "amt_surge": 1.261,
+        "amt_rank": 0.448,
+        "amt_1d_yi": 19.78,
+        "amt_5d_yi": 25.66,
+        "share_1d": 0.6,
+        "share_5d": 0.78,
+        "share5_pctile200": 68.0,
+        "ret_60": -0.063,
+        "composite": 0.247,
         "sector": "Energy"
       },
       {
@@ -148,31 +148,31 @@
         "breadth_60": 0.0,
         "amt_surge": 1.179,
         "amt_rank": 0.081,
-        "amt_1d_yi": 3.41,
+        "amt_1d_yi": 3.42,
         "amt_5d_yi": 3.12,
-        "share_1d": 0.11,
-        "share_5d": 0.1,
+        "share_1d": 0.1,
+        "share_5d": 0.09,
         "share5_pctile200": 58.0,
         "ret_60": 0.037,
-        "composite": 0.197,
+        "composite": 0.163,
         "sector": "Energy"
       },
       {
-        "sub_industry": "Fin Data & Stock Exchanges",
-        "n": 3,
-        "pct_high_250": 0.77,
-        "breadth_250": 66.667,
-        "breadth_60": 0.0,
-        "amt_surge": 0.836,
-        "amt_rank": 0.553,
-        "amt_1d_yi": 35.21,
-        "amt_5d_yi": 22.79,
-        "share_1d": 1.09,
-        "share_5d": 0.7,
-        "share5_pctile200": 32.0,
-        "ret_60": -0.052,
-        "composite": 0.099,
-        "sector": "Financials"
+        "sub_industry": "Semiconductor Equip & Mat",
+        "n": 11,
+        "pct_high_250": 0.572,
+        "breadth_250": 0.0,
+        "breadth_60": 9.091,
+        "amt_surge": 1.098,
+        "amt_rank": 0.64,
+        "amt_1d_yi": 183.24,
+        "amt_5d_yi": 167.68,
+        "share_1d": 5.55,
+        "share_5d": 5.11,
+        "share5_pctile200": 77.5,
+        "ret_60": -0.167,
+        "composite": 0.155,
+        "sector": "Info Tech"
       }
     ],
     "sectors": [
@@ -182,15 +182,15 @@
         "pct_high_250": 0.864,
         "breadth_250": 32.258,
         "breadth_60": 32.258,
-        "amt_surge": 1.135,
-        "amt_rank": 0.44,
-        "amt_1d_yi": 191.44,
-        "amt_5d_yi": 256.13,
-        "share_1d": 5.94,
+        "amt_surge": 1.129,
+        "amt_rank": 0.439,
+        "amt_1d_yi": 194.93,
+        "amt_5d_yi": 257.6,
+        "share_1d": 5.91,
         "share_5d": 7.84,
-        "share5_pctile200": 95.5,
-        "ret_60": 0.117,
-        "composite": 1.326
+        "share5_pctile200": 96.0,
+        "ret_60": 0.116,
+        "composite": 1.344
       },
       {
         "sector": "Consumer Staples",
@@ -199,62 +199,78 @@
         "breadth_250": 40.0,
         "breadth_60": 20.0,
         "amt_surge": 1.089,
-        "amt_rank": 0.488,
-        "amt_1d_yi": 37.19,
-        "amt_5d_yi": 47.18,
+        "amt_rank": 0.486,
+        "amt_1d_yi": 37.84,
+        "amt_5d_yi": 47.19,
         "share_1d": 1.15,
         "share_5d": 1.44,
         "share5_pctile200": 98.5,
         "ret_60": -0.007,
-        "composite": 1.042
+        "composite": 1.068
       },
       {
         "sector": "Consumer Discretionary",
         "n": 8,
-        "pct_high_250": 0.797,
+        "pct_high_250": 0.795,
         "breadth_250": 0.0,
         "breadth_60": 25.0,
-        "amt_surge": 1.096,
-        "amt_rank": 0.641,
-        "amt_1d_yi": 229.7,
-        "amt_5d_yi": 288.76,
-        "share_1d": 7.12,
-        "share_5d": 8.84,
-        "share5_pctile200": 52.0,
-        "ret_60": 0.04,
-        "composite": 0.008
+        "amt_surge": 1.088,
+        "amt_rank": 0.647,
+        "amt_1d_yi": 236.7,
+        "amt_5d_yi": 291.49,
+        "share_1d": 7.17,
+        "share_5d": 8.88,
+        "share5_pctile200": 49.0,
+        "ret_60": 0.044,
+        "composite": -0.025
       },
       {
         "sector": "Mat",
         "n": 22,
-        "pct_high_250": 0.801,
+        "pct_high_250": 0.793,
         "breadth_250": 18.182,
-        "breadth_60": 22.727,
-        "amt_surge": 0.926,
-        "amt_rank": 0.287,
-        "amt_1d_yi": 58.88,
-        "amt_5d_yi": 64.05,
-        "share_1d": 1.83,
-        "share_5d": 1.96,
+        "breadth_60": 13.636,
+        "amt_surge": 0.925,
+        "amt_rank": 0.286,
+        "amt_1d_yi": 61.77,
+        "amt_5d_yi": 64.75,
+        "share_1d": 1.87,
+        "share_5d": 1.97,
         "share5_pctile200": 55.0,
-        "ret_60": -0.103,
-        "composite": -0.159
+        "ret_60": -0.112,
+        "composite": -0.291
       },
       {
         "sector": "Energy",
         "n": 9,
-        "pct_high_250": 0.787,
+        "pct_high_250": 0.785,
         "breadth_250": 0.0,
         "breadth_60": 0.0,
-        "amt_surge": 1.173,
-        "amt_rank": 0.27,
-        "amt_1d_yi": 25.03,
-        "amt_5d_yi": 31.0,
-        "share_1d": 0.78,
-        "share_5d": 0.95,
-        "share5_pctile200": 60.0,
-        "ret_60": -0.043,
-        "composite": -0.295
+        "amt_surge": 1.169,
+        "amt_rank": 0.266,
+        "amt_1d_yi": 25.06,
+        "amt_5d_yi": 30.95,
+        "share_1d": 0.76,
+        "share_5d": 0.94,
+        "share5_pctile200": 60.5,
+        "ret_60": -0.047,
+        "composite": -0.293
+      },
+      {
+        "sector": "Industrials",
+        "n": 40,
+        "pct_high_250": 0.7,
+        "breadth_250": 5.0,
+        "breadth_60": 15.0,
+        "amt_surge": 0.908,
+        "amt_rank": 0.337,
+        "amt_1d_yi": 208.98,
+        "amt_5d_yi": 222.86,
+        "share_1d": 6.33,
+        "share_5d": 6.79,
+        "share5_pctile200": 54.0,
+        "ret_60": -0.102,
+        "composite": -0.501
       },
       {
         "sector": "Financials",
@@ -262,47 +278,31 @@
         "pct_high_250": 0.757,
         "breadth_250": 26.316,
         "breadth_60": 10.526,
-        "amt_surge": 0.856,
+        "amt_surge": 0.857,
         "amt_rank": 0.613,
-        "amt_1d_yi": 216.73,
-        "amt_5d_yi": 210.43,
-        "share_1d": 6.72,
+        "amt_1d_yi": 223.48,
+        "amt_5d_yi": 211.59,
+        "share_1d": 6.77,
         "share_5d": 6.44,
-        "share5_pctile200": 30.0,
+        "share5_pctile200": 32.5,
         "ret_60": -0.12,
-        "composite": -0.622
+        "composite": -0.584
       },
       {
         "sector": "Info Tech",
         "n": 54,
-        "pct_high_250": 0.625,
+        "pct_high_250": 0.617,
         "breadth_250": 5.556,
         "breadth_60": 7.407,
-        "amt_surge": 1.042,
-        "amt_rank": 0.71,
-        "amt_1d_yi": 1993.29,
-        "amt_5d_yi": 1814.43,
-        "share_1d": 61.83,
-        "share_5d": 55.56,
-        "share5_pctile200": 43.0,
-        "ret_60": -0.147,
-        "composite": -0.648
-      },
-      {
-        "sector": "Industrials",
-        "n": 40,
-        "pct_high_250": 0.708,
-        "breadth_250": 5.0,
-        "breadth_60": 15.0,
-        "amt_surge": 0.922,
-        "amt_rank": 0.337,
-        "amt_1d_yi": 211.63,
-        "amt_5d_yi": 221.02,
-        "share_1d": 6.56,
-        "share_5d": 6.77,
-        "share5_pctile200": 39.0,
-        "ret_60": -0.087,
-        "composite": -0.651
+        "amt_surge": 1.041,
+        "amt_rank": 0.711,
+        "amt_1d_yi": 2047.19,
+        "amt_5d_yi": 1824.42,
+        "share_1d": 62.03,
+        "share_5d": 55.55,
+        "share5_pctile200": 38.0,
+        "ret_60": -0.159,
+        "composite": -0.717
       }
     ]
   },
@@ -312,105 +312,105 @@
       "n": 3,
       "rs": 28.2,
       "rs_1w": -1.3,
-      "ret_60": 8.9
+      "ret_60": 8.4
     },
     {
       "sub_industry": "Oil & Gas Midstream",
       "n": 4,
       "rs": 22.6,
       "rs_1w": -6.3,
-      "ret_60": 1.6
+      "ret_60": 0.1
     },
     {
       "sub_industry": "Software - Infra",
       "n": 8,
       "rs": 20.9,
       "rs_1w": 11.9,
-      "ret_60": 5.4
+      "ret_60": 6.1
     },
     {
       "sub_industry": "Marine Shipping",
       "n": 4,
       "rs": 15.3,
       "rs_1w": 2.6,
-      "ret_60": -2.1
+      "ret_60": -4.4
     },
     {
       "sub_industry": "Oil & Gas Refg & Mktg",
       "n": 4,
       "rs": 13.9,
       "rs_1w": 1.6,
-      "ret_60": -11.0
+      "ret_60": -11.1
     },
     {
       "sub_industry": "Drug Mfr - General",
       "n": 17,
       "rs": 12.6,
       "rs_1w": -4.6,
-      "ret_60": 13.7
+      "ret_60": 14.8
     },
     {
       "sub_industry": "Biotech",
       "n": 7,
       "rs": 12.0,
       "rs_1w": 6.3,
-      "ret_60": 11.6
+      "ret_60": 10.8
     },
     {
       "sub_industry": "Credit Svc",
       "n": 3,
       "rs": 10.9,
       "rs_1w": -3.9,
-      "ret_60": 9.5
+      "ret_60": 8.5
     },
     {
       "sub_industry": "Specialty Chemicals",
       "n": 4,
       "rs": 6.3,
       "rs_1w": 0.7,
-      "ret_60": 6.1
+      "ret_60": 6.2
     },
     {
       "sub_industry": "Computer Hardware",
       "n": 3,
       "rs": 2.0,
       "rs_1w": 9.6,
-      "ret_60": -20.9
+      "ret_60": -26.9
     },
     {
       "sub_industry": "Semiconductor Equip & Mat",
       "n": 11,
       "rs": 0.7,
       "rs_1w": 17.0,
-      "ret_60": -9.4
+      "ret_60": -14.3
     },
     {
       "sub_industry": "Conglomerates",
       "n": 8,
       "rs": -2.1,
       "rs_1w": 4.3,
-      "ret_60": -3.6
+      "ret_60": -4.7
     },
     {
       "sub_industry": "Agricultural Inputs",
       "n": 3,
       "rs": -2.3,
       "rs_1w": -1.0,
-      "ret_60": -13.2
+      "ret_60": -12.4
     },
     {
       "sub_industry": "Gold",
       "n": 5,
       "rs": -3.8,
       "rs_1w": -0.1,
-      "ret_60": -10.8
+      "ret_60": -11.9
     },
     {
       "sub_industry": "Electrical Equip & Parts",
       "n": 9,
       "rs": -5.8,
       "rs_1w": 16.3,
-      "ret_60": -11.5
+      "ret_60": -16.8
     }
   ],
   "rs_momentum": [
@@ -419,105 +419,105 @@
       "n": 6,
       "rs": -14.7,
       "rs_1w": 17.8,
-      "ret_60": -20.3
+      "ret_60": -23.6
     },
     {
       "sub_industry": "Semiconductor Equip & Mat",
       "n": 11,
       "rs": 0.7,
       "rs_1w": 17.0,
-      "ret_60": -9.4
+      "ret_60": -14.3
     },
     {
       "sub_industry": "Electrical Equip & Parts",
       "n": 9,
       "rs": -5.8,
       "rs_1w": 16.3,
-      "ret_60": -11.5
+      "ret_60": -16.8
     },
     {
       "sub_industry": "Software - Infra",
       "n": 8,
       "rs": 20.9,
       "rs_1w": 11.9,
-      "ret_60": 5.4
+      "ret_60": 6.1
     },
     {
       "sub_industry": "Computer Hardware",
       "n": 3,
       "rs": 2.0,
       "rs_1w": 9.6,
-      "ret_60": -20.9
+      "ret_60": -26.9
     },
     {
       "sub_industry": "Specialty Indl Mach",
       "n": 6,
       "rs": -26.3,
       "rs_1w": 7.6,
-      "ret_60": -28.0
+      "ret_60": -29.7
     },
     {
       "sub_industry": "Comm Equip",
       "n": 3,
       "rs": -26.3,
       "rs_1w": 7.4,
-      "ret_60": -35.4
-    },
-    {
-      "sub_industry": "Internet Content & Info",
-      "n": 3,
-      "rs": -10.4,
-      "rs_1w": 6.3,
-      "ret_60": -24.1
+      "ret_60": -37.8
     },
     {
       "sub_industry": "Biotech",
       "n": 7,
       "rs": 12.0,
       "rs_1w": 6.3,
-      "ret_60": 11.6
+      "ret_60": 10.8
+    },
+    {
+      "sub_industry": "Internet Content & Info",
+      "n": 3,
+      "rs": -10.4,
+      "rs_1w": 6.3,
+      "ret_60": -24.3
     },
     {
       "sub_industry": "Utilities - Independent Po…",
       "n": 4,
       "rs": -26.1,
       "rs_1w": 5.4,
-      "ret_60": -12.9
+      "ret_60": -11.0
     },
     {
       "sub_industry": "Semiconductors",
       "n": 12,
       "rs": -11.5,
       "rs_1w": 5.1,
-      "ret_60": -23.2
+      "ret_60": -24.7
     },
     {
       "sub_industry": "Conglomerates",
       "n": 8,
       "rs": -2.1,
       "rs_1w": 4.3,
-      "ret_60": -3.6
+      "ret_60": -4.7
     },
     {
       "sub_industry": "Marine Shipping",
       "n": 4,
       "rs": 15.3,
       "rs_1w": 2.6,
-      "ret_60": -2.1
+      "ret_60": -4.4
     },
     {
       "sub_industry": "Aero & Def",
       "n": 11,
       "rs": -11.9,
       "rs_1w": 2.2,
-      "ret_60": -8.1
+      "ret_60": -8.5
     },
     {
       "sub_industry": "Copper",
       "n": 3,
       "rs": -19.1,
       "rs_1w": 1.7,
-      "ret_60": -22.6
+      "ret_60": -22.7
     }
   ],
   "part1c1": [
@@ -528,12 +528,12 @@
       "sector": "Consumer Staples",
       "close": 1095.26,
       "pct_high_250": 0.998,
-      "amt_surge": 1.326,
+      "amt_surge": 1.327,
       "amt_rank": 0.878,
       "ret_60": 0.249,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 1.66,
+      "hotness": 1.673,
       "sales_growth": 0.116,
       "earn_growth": 0.152,
       "roe": 0.067,
@@ -571,12 +571,12 @@
       "sector": "Consumer Discretionary",
       "close": 424.76,
       "pct_high_250": 0.867,
-      "amt_surge": 0.651,
+      "amt_surge": 0.652,
       "amt_rank": 0.99,
       "ret_60": 0.155,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 0.571,
+      "hotness": 0.584,
       "sales_growth": 0.255,
       "earn_growth": -0.05,
       "roe": 0.013,
@@ -614,12 +614,12 @@
       "sector": "Consumer Discretionary",
       "close": 281.0,
       "pct_high_250": 0.846,
-      "amt_surge": 1.163,
-      "amt_rank": 0.701,
+      "amt_surge": 1.167,
+      "amt_rank": 0.695,
       "ret_60": 0.116,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 0.506,
+      "hotness": 0.516,
       "sales_growth": 0.037,
       "earn_growth": 0.048,
       "roe": -2.046,
@@ -655,57 +655,19 @@
       "name": "Mitsubishi",
       "sub_industry": "Conglomerates",
       "sector": "Industrials",
-      "close": 33.702,
-      "pct_high_250": 0.934,
-      "amt_surge": 1.156,
+      "close": 33.111,
+      "pct_high_250": 0.919,
+      "amt_surge": 1.091,
       "amt_rank": 0.355,
-      "ret_60": 0.13,
+      "ret_60": 0.068,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 0.494,
+      "hotness": 0.368,
       "sales_growth": null,
       "earn_growth": null,
       "roe": null,
-      "pct_high_126": 1.0,
+      "pct_high_126": 0.984,
       "nh_ratio_126": 0.008
-    },
-    {
-      "ticker": "8012.JP",
-      "name": "Nagase &",
-      "sub_industry": "Specialty Chemicals",
-      "sector": "Mat",
-      "close": 8.05,
-      "pct_high_250": 1.0,
-      "amt_surge": 1.265,
-      "amt_rank": 0.005,
-      "ret_60": 0.128,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "hotness": 0.07,
-      "sales_growth": null,
-      "earn_growth": null,
-      "roe": null,
-      "pct_high_126": 1.0,
-      "nh_ratio_126": 0.024
-    },
-    {
-      "ticker": "4578.JP",
-      "name": "Otsuka",
-      "sub_industry": "Drug Mfr - General",
-      "sector": "Health Care",
-      "close": 81.645,
-      "pct_high_250": 1.0,
-      "amt_surge": 1.126,
-      "amt_rank": 0.117,
-      "ret_60": 0.078,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "hotness": 0.043,
-      "sales_growth": null,
-      "earn_growth": null,
-      "roe": null,
-      "pct_high_126": 1.0,
-      "nh_ratio_126": 0.048
     },
     {
       "ticker": "RTX.US",
@@ -719,7 +681,7 @@
       "ret_60": 0.044,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 0.038,
+      "hotness": 0.047,
       "sales_growth": 0.145,
       "earn_growth": 0.291,
       "roe": 0.032,
@@ -762,7 +724,7 @@
       "ret_60": 0.141,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": -0.252,
+      "hotness": -0.242,
       "sales_growth": 0.051,
       "earn_growth": -0.068,
       "roe": 0.062,
@@ -800,12 +762,12 @@
       "sector": "Health Care",
       "close": 51.35,
       "pct_high_250": 0.869,
-      "amt_surge": 0.715,
+      "amt_surge": 0.713,
       "amt_rank": 0.228,
       "ret_60": 0.065,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": -0.449,
+      "hotness": -0.442,
       "sales_growth": null,
       "earn_growth": null,
       "roe": null,
@@ -843,18 +805,18 @@
       "name": "Takeda Pharmaceutica…",
       "sub_industry": "Drug Mfr - Specialty & Gen…",
       "sector": "Health Care",
-      "close": 46.078,
-      "pct_high_250": 1.0,
-      "amt_surge": 1.598,
+      "close": 45.889,
+      "pct_high_250": 0.997,
+      "amt_surge": 1.585,
       "amt_rank": 0.381,
-      "ret_60": 0.295,
+      "ret_60": 0.273,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 1.956,
+      "hotness": 1.896,
       "sales_growth": null,
       "earn_growth": null,
       "roe": null,
-      "pct_high_126": 1.0,
+      "pct_high_126": 0.997,
       "nh_ratio_126": 0.183
     },
     {
@@ -865,11 +827,11 @@
       "close": 302.75,
       "pct_high_250": 1.0,
       "amt_surge": 1.662,
-      "amt_rank": 0.716,
+      "amt_rank": 0.701,
       "ret_60": 0.823,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 1.82,
+      "hotness": 1.819,
       "sales_growth": 0.254,
       "earn_growth": -2.366,
       "roe": -0.006,
@@ -907,12 +869,12 @@
       "sector": "Info Tech",
       "close": 461.91,
       "pct_high_250": 1.0,
-      "amt_surge": 1.614,
+      "amt_surge": 1.62,
       "amt_rank": 0.924,
       "ret_60": 0.378,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 1.354,
+      "hotness": 1.368,
       "sales_growth": 0.311,
       "earn_growth": -1.676,
       "roe": -0.01,
@@ -955,7 +917,7 @@
       "ret_60": 0.173,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 1.294,
+      "hotness": 1.305,
       "sales_growth": 0.144,
       "earn_growth": 0.068,
       "roe": 0.159,
@@ -991,18 +953,18 @@
       "name": "Astellas Pharma",
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
-      "close": 18.585,
-      "pct_high_250": 1.0,
-      "amt_surge": 1.353,
-      "amt_rank": 0.234,
-      "ret_60": 0.273,
+      "close": 18.476,
+      "pct_high_250": 0.996,
+      "amt_surge": 1.338,
+      "amt_rank": 0.244,
+      "ret_60": 0.253,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 1.069,
+      "hotness": 1.071,
       "sales_growth": null,
       "earn_growth": null,
       "roe": null,
-      "pct_high_126": 1.0,
+      "pct_high_126": 0.996,
       "nh_ratio_126": 0.071
     },
     {
@@ -1012,12 +974,12 @@
       "sector": "Financials",
       "close": 666.83,
       "pct_high_250": 0.991,
-      "amt_surge": 1.042,
+      "amt_surge": 1.043,
       "amt_rank": 0.802,
       "ret_60": 0.177,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "hotness": 1.033,
+      "hotness": 1.044,
       "sales_growth": 0.141,
       "earn_growth": 0.186,
       "roe": 0.712,
@@ -1055,12 +1017,12 @@
       "sector": "Health Care",
       "close": 477.52,
       "pct_high_250": 0.99,
-      "amt_surge": 1.262,
-      "amt_rank": 0.746,
+      "amt_surge": 1.263,
+      "amt_rank": 0.741,
       "ret_60": 0.227,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 0.997,
+      "hotness": 1.002,
       "sales_growth": 0.095,
       "earn_growth": 0.658,
       "roe": 0.228,
@@ -1098,12 +1060,12 @@
       "sector": "Health Care",
       "close": 1001.37,
       "pct_high_250": 1.0,
-      "amt_surge": 1.383,
-      "amt_rank": 0.579,
+      "amt_surge": 1.382,
+      "amt_rank": 0.558,
       "ret_60": 0.241,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 0.972,
+      "hotness": 0.963,
       "sales_growth": 0.167,
       "earn_growth": -0.068,
       "roe": 0.041,
@@ -1142,11 +1104,11 @@
       "close": 54.12,
       "pct_high_250": 0.99,
       "amt_surge": 1.512,
-      "amt_rank": 0.294,
+      "amt_rank": 0.289,
       "ret_60": 0.263,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 0.889,
+      "hotness": 0.894,
       "sales_growth": null,
       "earn_growth": null,
       "roe": null,
@@ -1182,38 +1144,19 @@
       "name": "Fujifilm",
       "sub_industry": "Conglomerates",
       "sector": "Industrials",
-      "close": 24.242,
+      "close": 24.465,
       "pct_high_250": 1.0,
-      "amt_surge": 0.984,
-      "amt_rank": 0.132,
-      "ret_60": 0.179,
+      "amt_surge": 0.989,
+      "amt_rank": 0.147,
+      "ret_60": 0.199,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 0.414,
+      "hotness": 0.502,
       "sales_growth": null,
       "earn_growth": null,
       "roe": null,
       "pct_high_126": 1.0,
-      "nh_ratio_126": 0.103
-    },
-    {
-      "ticker": "6988.JP",
-      "name": "Nitto Denko",
-      "sub_industry": "Specialty Chemicals",
-      "sector": "Mat",
-      "close": 23.776,
-      "pct_high_250": 1.0,
-      "amt_surge": 1.103,
-      "amt_rank": 0.091,
-      "ret_60": 0.114,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "hotness": 0.363,
-      "sales_growth": null,
-      "earn_growth": null,
-      "roe": null,
-      "pct_high_126": 1.0,
-      "nh_ratio_126": 0.063
+      "nh_ratio_126": 0.111
     },
     {
       "ticker": "APD.US",
@@ -1222,12 +1165,12 @@
       "sector": "Mat",
       "close": 323.63,
       "pct_high_250": 1.0,
-      "amt_surge": 0.846,
+      "amt_surge": 0.848,
       "amt_rank": 0.36,
       "ret_60": 0.103,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "hotness": 0.308,
+      "hotness": 0.319,
       "sales_growth": 0.046,
       "earn_growth": -3.018,
       "roe": -0.098,
@@ -1257,20 +1200,28 @@
         4.5,
         0.0
       ]
+    },
+    {
+      "ticker": "4578.JP",
+      "name": "Otsuka",
+      "sub_industry": "Drug Mfr - General",
+      "sector": "Health Care",
+      "close": 82.637,
+      "pct_high_250": 1.0,
+      "amt_surge": 1.092,
+      "amt_rank": 0.122,
+      "ret_60": 0.088,
+      "ma_aligned": 1,
+      "days_below_ma10": 0,
+      "hotness": 0.087,
+      "sales_growth": null,
+      "earn_growth": null,
+      "roe": null,
+      "pct_high_126": 1.0,
+      "nh_ratio_126": 0.056
     }
   ],
   "part3": [
-    {
-      "ticker": "5801.JP",
-      "name": "Furukawa Electric",
-      "sub_industry": "Electrical Equip & Parts",
-      "close": 14.13,
-      "ret_1d": 7.9,
-      "ret_3d": 11.8,
-      "vol_ratio": 2.26,
-      "trigger": "SOS+3日",
-      "hotness": -0.662
-    },
     {
       "ticker": "ZS.US",
       "name": "Zscaler",
@@ -1280,7 +1231,7 @@
       "ret_3d": 16.2,
       "vol_ratio": 1.95,
       "trigger": "SOS",
-      "hotness": 1.82,
+      "hotness": 1.819,
       "fund_periods": [
         "202607",
         "202604",
@@ -1307,17 +1258,6 @@
       ]
     },
     {
-      "ticker": "4062.JP",
-      "name": "Ibiden",
-      "sub_industry": "Electronic Comp",
-      "close": 40.63,
-      "ret_1d": 7.4,
-      "ret_3d": 16.7,
-      "vol_ratio": 1.67,
-      "trigger": "SOS",
-      "hotness": 0.355
-    },
-    {
       "ticker": "ALNY.US",
       "name": "Alnylam",
       "sub_industry": "Biotech",
@@ -1326,7 +1266,7 @@
       "ret_3d": 8.8,
       "vol_ratio": 1.52,
       "trigger": "SOS",
-      "hotness": -0.73,
+      "hotness": -0.716,
       "fund_periods": [
         "202606",
         "202603",
@@ -1361,7 +1301,7 @@
       "ret_3d": -2.6,
       "vol_ratio": 3.24,
       "trigger": "SOS 3日",
-      "hotness": 0.357,
+      "hotness": 0.367,
       "fund_periods": [
         "202607",
         "202604",
@@ -1388,26 +1328,15 @@
       ]
     },
     {
-      "ticker": "4063.JP",
-      "name": "Shin-Etsu Chemical",
-      "sub_industry": "Chemicals",
-      "close": 38.45,
-      "ret_1d": 1.9,
-      "ret_3d": 3.8,
-      "vol_ratio": 0.85,
+      "ticker": "4062.JP",
+      "name": "Ibiden",
+      "sub_industry": "Electronic Comp",
+      "close": 37.56,
+      "ret_1d": -7.4,
+      "ret_3d": 2.4,
+      "vol_ratio": 1.97,
       "trigger": "SOS 3日",
-      "hotness": -0.501
-    },
-    {
-      "ticker": "8053.JP",
-      "name": "Sumitomo",
-      "sub_industry": "Conglomerates",
-      "close": 10.49,
-      "ret_1d": 2.9,
-      "ret_3d": 2.6,
-      "vol_ratio": 0.79,
-      "trigger": "SOS 3日",
-      "hotness": -0.41
+      "hotness": 0.352
     },
     {
       "ticker": "VLO.US",
@@ -1418,7 +1347,7 @@
       "ret_3d": 5.1,
       "vol_ratio": 0.74,
       "trigger": "SOS 3日",
-      "hotness": 0.671,
+      "hotness": 0.679,
       "fund_periods": [
         "202606",
         "202603",
@@ -1453,7 +1382,7 @@
       "ret_3d": 18.1,
       "vol_ratio": 0.67,
       "trigger": "SOS 3日",
-      "hotness": 0.443,
+      "hotness": 0.453,
       "fund_periods": [
         "202606",
         "202603",
@@ -1480,50 +1409,15 @@
       ]
     },
     {
-      "ticker": "MRNA.US",
-      "name": "Moderna",
-      "sub_industry": "Biotech",
-      "close": 245.96,
-      "ret_1d": -2.7,
-      "ret_3d": 0.9,
-      "vol_ratio": 0.66,
-      "trigger": "SOS 3日",
-      "hotness": 1.646,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        2.1,
-        260.2,
-        -29.8,
-        -45.4
-      ],
-      "profit_yoy4": [
-        5.2,
-        -38.3,
-        26.2,
-        -1638.5
-      ],
-      "roe4": [
-        -11.0,
-        -16.7,
-        -9.2,
-        -2.1
-      ]
-    },
-    {
       "ticker": "GOOGL.US",
       "name": "Alphabet",
       "sub_industry": "Internet Content & Info",
       "close": 291.71,
       "ret_1d": 0.0,
       "ret_3d": -1.2,
-      "vol_ratio": 0.65,
+      "vol_ratio": 0.66,
       "trigger": "SOS 3日",
-      "hotness": 0.244,
+      "hotness": 0.255,
       "fund_periods": [
         "202606",
         "202603",
@@ -1547,6 +1441,41 @@
         14.0,
         8.6,
         9.3
+      ]
+    },
+    {
+      "ticker": "MRNA.US",
+      "name": "Moderna",
+      "sub_industry": "Biotech",
+      "close": 245.96,
+      "ret_1d": -2.7,
+      "ret_3d": 0.9,
+      "vol_ratio": 0.66,
+      "trigger": "SOS 3日",
+      "hotness": 1.659,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        2.1,
+        260.2,
+        -29.8,
+        -45.4
+      ],
+      "profit_yoy4": [
+        5.2,
+        -38.3,
+        26.2,
+        -1638.5
+      ],
+      "roe4": [
+        -11.0,
+        -16.7,
+        -9.2,
+        -2.1
       ]
     }
   ],
@@ -1757,18 +1686,6 @@
       ]
     },
     {
-      "ticker": "GLNCY.US",
-      "name": "Glencore plc",
-      "sub_industry": "Other Industrial Metals & Mining",
-      "close": 12.65,
-      "sig": "",
-      "tr": -1.3,
-      "mom": 78.0,
-      "panic": "✓",
-      "weekly": "无背离",
-      "days": 1
-    },
-    {
       "ticker": "NTR.US",
       "name": "Nutrien Ltd.",
       "sub_industry": "Agricultural Inputs",
@@ -1839,42 +1756,6 @@
         null,
         29.1
       ]
-    },
-    {
-      "ticker": "5020.JP",
-      "name": "ENEOS Holdings, Inc.",
-      "sub_industry": "Oil & Gas Refining & Marketing",
-      "close": 7.875,
-      "sig": "",
-      "tr": 12.1,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 2
-    },
-    {
-      "ticker": "6594.JP",
-      "name": "Nidec Corporation",
-      "sub_industry": "Specialty Industrial Machinery",
-      "close": 10.293,
-      "sig": "",
-      "tr": -1.7,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 2
-    },
-    {
-      "ticker": "8015.JP",
-      "name": "Toyota Tsusho",
-      "sub_industry": "Conglomerates",
-      "close": 40.527,
-      "sig": "",
-      "tr": 9.3,
-      "mom": "",
-      "panic": "✓",
-      "weekly": "无背离",
-      "days": 2
     },
     {
       "ticker": "AMD.US",
@@ -2105,6 +1986,18 @@
       ]
     },
     {
+      "ticker": "GLNCY.US",
+      "name": "Glencore plc",
+      "sub_industry": "Other Industrial Metals & Mining",
+      "close": 12.61,
+      "sig": "",
+      "tr": 0.4,
+      "mom": 80.0,
+      "panic": "",
+      "weekly": "无背离",
+      "days": 2
+    },
+    {
       "ticker": "MPC.US",
       "name": "Marathon Petroleum",
       "sub_industry": "Oil & Gas Refining & Marketing",
@@ -2213,171 +2106,39 @@
       ]
     },
     {
-      "ticker": "4062.JP",
-      "name": "Ibiden",
-      "sub_industry": "Electronic Components",
-      "close": 40.633,
+      "ticker": "5020.JP",
+      "name": "ENEOS Holdings, Inc.",
+      "sub_industry": "Oil & Gas Refining & Marketing",
+      "close": 7.69,
       "sig": "",
-      "tr": -0.7,
-      "mom": "",
-      "panic": "",
-      "weekly": "无背离",
-      "days": 3
-    },
-    {
-      "ticker": "4063.JP",
-      "name": "Shin-Etsu Chemical",
-      "sub_industry": "Chemicals",
-      "close": 38.451,
-      "sig": "",
-      "tr": 43.6,
+      "tr": 12.8,
       "mom": "",
       "panic": "",
       "weekly": "背离",
       "days": 3
     },
     {
-      "ticker": "6146.JP",
-      "name": "DISCO",
-      "sub_industry": "Semiconductor Equipment & Materials",
-      "close": 303.955,
-      "sig": "",
-      "tr": 24.3,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 3
-    },
-    {
-      "ticker": "6361.JP",
-      "name": "Ebara",
+      "ticker": "6594.JP",
+      "name": "Nidec Corporation",
       "sub_industry": "Specialty Industrial Machinery",
-      "close": 24.08,
+      "close": 9.862,
       "sig": "",
-      "tr": 11.4,
+      "tr": -2.1,
       "mom": "",
       "panic": "",
       "weekly": "背离",
       "days": 3
     },
     {
-      "ticker": "6503.JP",
-      "name": "Mitsubishi Electric Corp.",
-      "sub_industry": "Electrical Equipment & Parts",
-      "close": 31.688,
-      "sig": "",
-      "tr": 19.6,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 3
-    },
-    {
-      "ticker": "6504.JP",
-      "name": "Fuji Electric Co., Ltd.",
-      "sub_industry": "Electrical Equipment & Parts",
-      "close": 74.248,
-      "sig": "",
-      "tr": 12.3,
-      "mom": "",
-      "panic": "",
-      "weekly": "无背离",
-      "days": 3
-    },
-    {
-      "ticker": "6506.JP",
-      "name": "Yaskawa",
-      "sub_industry": "Electrical Equipment & Parts",
-      "close": 24.198,
-      "sig": "",
-      "tr": 12.3,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 3
-    },
-    {
-      "ticker": "6857.JP",
-      "name": "Advantest",
-      "sub_industry": "Semiconductor Equipment & Materials",
-      "close": 184.486,
-      "sig": "",
-      "tr": 9.2,
-      "mom": "",
-      "panic": "✓",
-      "weekly": "无背离",
-      "days": 3
-    },
-    {
-      "ticker": "6920.JP",
-      "name": "Lasertec",
-      "sub_industry": "Semiconductor Equipment & Materials",
-      "close": 242.978,
-      "sig": "",
-      "tr": 23.4,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 3
-    },
-    {
-      "ticker": "6976.JP",
-      "name": "Taiyo Yuden Co., Ltd.",
-      "sub_industry": "Electronic Components",
-      "close": 50.181,
-      "sig": "",
-      "tr": 17.1,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 3
-    },
-    {
-      "ticker": "6981.JP",
-      "name": "Murata",
-      "sub_industry": "Electronic Components",
-      "close": 36.748,
-      "sig": "",
-      "tr": 16.6,
-      "mom": "",
-      "panic": "",
-      "weekly": "无背离",
-      "days": 3
-    },
-    {
-      "ticker": "7011.JP",
-      "name": "Mitsubishi Heavy Industries, L",
-      "sub_industry": "Specialty Industrial Machinery",
-      "close": 19.325,
-      "sig": "",
-      "tr": 6.1,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 3
-    },
-    {
-      "ticker": "7911.JP",
-      "name": "TOPPAN Holdings",
+      "ticker": "8015.JP",
+      "name": "Toyota Tsusho",
       "sub_industry": "Conglomerates",
-      "close": 12.056,
+      "close": 39.1,
       "sig": "",
-      "tr": 0.3,
+      "tr": 9.7,
       "mom": "",
       "panic": "",
       "weekly": "无背离",
-      "days": 3
-    },
-    {
-      "ticker": "8035.JP",
-      "name": "Tokyo Electron",
-      "sub_industry": "Semiconductor Equipment & Materials",
-      "close": 56.999,
-      "sig": "",
-      "tr": 16.8,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
       "days": 3
     },
     {
@@ -3491,7 +3252,7 @@
       "close": 14.47,
       "sig": "",
       "tr": -0.4,
-      "mom": 84.0,
+      "mom": 85.0,
       "panic": "✓",
       "weekly": "无背离",
       "days": 3,
@@ -3593,72 +3354,168 @@
       ]
     },
     {
-      "ticker": "3436.JP",
-      "name": "SUMCO",
-      "sub_industry": "Semiconductor Equipment & Materials",
-      "close": 15.515,
+      "ticker": "4062.JP",
+      "name": "Ibiden",
+      "sub_industry": "Electronic Components",
+      "close": 37.56,
       "sig": "",
-      "tr": 14.1,
+      "tr": 0.4,
       "mom": "",
       "panic": "",
       "weekly": "无背离",
       "days": 4
     },
     {
-      "ticker": "4186.JP",
-      "name": "Tokyo Ohka Kogyo",
-      "sub_industry": "Electronic Components",
-      "close": 48.714,
+      "ticker": "4063.JP",
+      "name": "Shin-Etsu Chemical",
+      "sub_industry": "Chemicals",
+      "close": 37.107,
       "sig": "",
-      "tr": 29.7,
+      "tr": 47.1,
       "mom": "",
       "panic": "",
       "weekly": "背离",
       "days": 4
     },
     {
-      "ticker": "5801.JP",
-      "name": "Furukawa Electric",
-      "sub_industry": "Electrical Equipment & Parts",
-      "close": 14.132,
-      "sig": "",
-      "tr": 3.8,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 4
-    },
-    {
-      "ticker": "5802.JP",
-      "name": "Sumitomo Electric",
-      "sub_industry": "Auto Parts",
-      "close": 9.899,
-      "sig": "",
-      "tr": 11.9,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 4
-    },
-    {
-      "ticker": "6762.JP",
-      "name": "TDK",
-      "sub_industry": "Electronic Components",
-      "close": 16.354,
-      "sig": "",
-      "tr": 19.4,
-      "mom": "",
-      "panic": "",
-      "weekly": "背离",
-      "days": 4
-    },
-    {
-      "ticker": "7735.JP",
-      "name": "SCREEN Holdings",
+      "ticker": "6146.JP",
+      "name": "DISCO",
       "sub_industry": "Semiconductor Equipment & Materials",
-      "close": 52.207,
+      "close": 284.0,
       "sig": "",
-      "tr": -0.1,
+      "tr": 25.1,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "6361.JP",
+      "name": "Ebara",
+      "sub_industry": "Specialty Industrial Machinery",
+      "close": 22.529,
+      "sig": "",
+      "tr": 12.4,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "6503.JP",
+      "name": "Mitsubishi Electric Corp.",
+      "sub_industry": "Electrical Equipment & Parts",
+      "close": 31.087,
+      "sig": "",
+      "tr": 22.0,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "6504.JP",
+      "name": "Fuji Electric Co., Ltd.",
+      "sub_industry": "Electrical Equipment & Parts",
+      "close": 70.969,
+      "sig": "",
+      "tr": 13.4,
+      "mom": "",
+      "panic": "",
+      "weekly": "无背离",
+      "days": 4
+    },
+    {
+      "ticker": "6506.JP",
+      "name": "Yaskawa",
+      "sub_industry": "Electrical Equipment & Parts",
+      "close": 22.808,
+      "sig": "",
+      "tr": 13.6,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "6857.JP",
+      "name": "Advantest",
+      "sub_industry": "Semiconductor Equipment & Materials",
+      "close": 173.466,
+      "sig": "",
+      "tr": 9.3,
+      "mom": "",
+      "panic": "✓",
+      "weekly": "无背离",
+      "days": 4
+    },
+    {
+      "ticker": "6920.JP",
+      "name": "Lasertec",
+      "sub_industry": "Semiconductor Equipment & Materials",
+      "close": 229.26,
+      "sig": "",
+      "tr": 25.4,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "6976.JP",
+      "name": "Taiyo Yuden Co., Ltd.",
+      "sub_industry": "Electronic Components",
+      "close": 46.584,
+      "sig": "",
+      "tr": 18.8,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "6981.JP",
+      "name": "Murata",
+      "sub_industry": "Electronic Components",
+      "close": 34.867,
+      "sig": "",
+      "tr": 18.0,
+      "mom": "",
+      "panic": "",
+      "weekly": "无背离",
+      "days": 4
+    },
+    {
+      "ticker": "7011.JP",
+      "name": "Mitsubishi Heavy Industries, L",
+      "sub_industry": "Specialty Industrial Machinery",
+      "close": 18.848,
+      "sig": "",
+      "tr": 7.9,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 4
+    },
+    {
+      "ticker": "7911.JP",
+      "name": "TOPPAN Holdings",
+      "sub_industry": "Conglomerates",
+      "close": 11.42,
+      "sig": "",
+      "tr": 1.3,
+      "mom": "",
+      "panic": "",
+      "weekly": "无背离",
+      "days": 4
+    },
+    {
+      "ticker": "8035.JP",
+      "name": "Tokyo Electron",
+      "sub_industry": "Semiconductor Equipment & Materials",
+      "close": 52.977,
+      "sig": "",
+      "tr": 16.8,
       "mom": "",
       "panic": "",
       "weekly": "背离",
@@ -4385,6 +4242,78 @@
       ]
     },
     {
+      "ticker": "3436.JP",
+      "name": "SUMCO",
+      "sub_industry": "Semiconductor Equipment & Materials",
+      "close": 13.939,
+      "sig": "",
+      "tr": 15.4,
+      "mom": "",
+      "panic": "",
+      "weekly": "无背离",
+      "days": 5
+    },
+    {
+      "ticker": "4186.JP",
+      "name": "Tokyo Ohka Kogyo",
+      "sub_industry": "Electronic Components",
+      "close": 46.026,
+      "sig": "",
+      "tr": 31.0,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 5
+    },
+    {
+      "ticker": "5801.JP",
+      "name": "Furukawa Electric",
+      "sub_industry": "Electrical Equipment & Parts",
+      "close": 13.08,
+      "sig": "",
+      "tr": 4.7,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 5
+    },
+    {
+      "ticker": "5802.JP",
+      "name": "Sumitomo Electric",
+      "sub_industry": "Auto Parts",
+      "close": 9.579,
+      "sig": "",
+      "tr": 13.5,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 5
+    },
+    {
+      "ticker": "6762.JP",
+      "name": "TDK",
+      "sub_industry": "Electronic Components",
+      "close": 15.32,
+      "sig": "",
+      "tr": 20.6,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 5
+    },
+    {
+      "ticker": "7735.JP",
+      "name": "SCREEN Holdings",
+      "sub_industry": "Semiconductor Equipment & Materials",
+      "close": 47.9,
+      "sig": "",
+      "tr": -0.0,
+      "mom": "",
+      "panic": "",
+      "weekly": "背离",
+      "days": 5
+    },
+    {
       "ticker": "ASTS.US",
       "name": "AST SpaceMobile",
       "sub_industry": "Communication Equipment",
@@ -4681,7 +4610,7 @@
       "close": 176.66,
       "sig": "s",
       "tr": 88.9,
-      "mom": 40.0,
+      "mom": 39.0,
       "panic": "",
       "weekly": "柱≥0",
       "days": 0
@@ -4777,7 +4706,7 @@
       "close": 171.8,
       "sig": "",
       "tr": 88.8,
-      "mom": 25.0,
+      "mom": 26.0,
       "panic": "",
       "weekly": "柱≥0",
       "days": 3
@@ -4885,32 +4814,32 @@
       "name": "Takeda Pharmaceutica…",
       "sub_industry": "Drug Mfr - Specialty & Gen…",
       "sector": "Health Care",
-      "close": 46.078,
-      "hotness": 1.956,
-      "ret_60": 0.295,
-      "pct_high_250": 1.0,
+      "close": 45.889,
+      "hotness": 1.896,
+      "ret_60": 0.273,
+      "pct_high_250": 0.997,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "sata_d": 10,
+      "sata_d": 8,
       "sata_w": 10,
       "stage": "2",
       "sub": "2C",
-      "sub_days": 80,
+      "sub_days": 81,
       "sub_hist": [
         [
-          80,
+          81,
           "2A→2C"
         ],
         [
-          85,
+          86,
           "2C→2A"
         ],
         [
-          220,
+          221,
           "2A→2C"
         ]
       ],
-      "stage_days": 253,
+      "stage_days": 254,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -4924,7 +4853,7 @@
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 302.75,
-      "hotness": 1.82,
+      "hotness": 1.819,
       "ret_60": 0.823,
       "pct_high_250": 1.0,
       "ma_aligned": 0,
@@ -4988,7 +4917,7 @@
       "sub_industry": "Discount Stores",
       "sector": "Consumer Staples",
       "close": 1095.26,
-      "hotness": 1.66,
+      "hotness": 1.673,
       "ret_60": 0.249,
       "pct_high_250": 0.998,
       "ma_aligned": 1,
@@ -5050,7 +4979,7 @@
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 245.96,
-      "hotness": 1.646,
+      "hotness": 1.659,
       "ret_60": 0.814,
       "pct_high_250": 0.914,
       "ma_aligned": 0,
@@ -5115,7 +5044,7 @@
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 271.62,
-      "hotness": 1.636,
+      "hotness": 1.652,
       "ret_60": 0.307,
       "pct_high_250": 0.974,
       "ma_aligned": 0,
@@ -5181,7 +5110,7 @@
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 461.91,
-      "hotness": 1.354,
+      "hotness": 1.368,
       "ret_60": 0.378,
       "pct_high_250": 1.0,
       "ma_aligned": 0,
@@ -5245,7 +5174,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 285.6,
-      "hotness": 1.336,
+      "hotness": 1.337,
       "ret_60": 0.145,
       "pct_high_250": 0.951,
       "ma_aligned": 0,
@@ -5310,7 +5239,7 @@
       "sub_industry": "Credit Svc",
       "sector": "Financials",
       "close": 430.33,
-      "hotness": 1.294,
+      "hotness": 1.305,
       "ret_60": 0.173,
       "pct_high_250": 0.988,
       "ma_aligned": 0,
@@ -5367,40 +5296,12 @@
       ]
     },
     {
-      "ticker": "6857.JP",
-      "name": "Advantest",
-      "sub_industry": "Semiconductor Equip & Mat",
-      "sector": "Info Tech",
-      "close": 184.486,
-      "hotness": 1.292,
-      "ret_60": -0.087,
-      "pct_high_250": 0.709,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 2,
-      "sata_w": 1,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 554,
-      "sub_hist": [],
-      "stage_days": 302,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "减速",
-        "周MACD死叉"
-      ],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "t34": null
-    },
-    {
       "ticker": "AMD.US",
       "name": "AMD",
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 490.43,
-      "hotness": 1.269,
+      "hotness": 1.282,
       "ret_60": -0.059,
       "pct_high_250": 0.755,
       "ma_aligned": 0,
@@ -5464,7 +5365,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 1390.95,
-      "hotness": 1.259,
+      "hotness": 1.272,
       "ret_60": 0.239,
       "pct_high_250": 0.964,
       "ma_aligned": 0,
@@ -5524,12 +5425,39 @@
       ]
     },
     {
+      "ticker": "6857.JP",
+      "name": "Advantest",
+      "sub_industry": "Semiconductor Equip & Mat",
+      "sector": "Info Tech",
+      "close": 173.466,
+      "hotness": 1.249,
+      "ret_60": -0.133,
+      "pct_high_250": 0.668,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 1,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 554,
+      "sub_hist": [],
+      "stage_days": 302,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "周MACD死叉"
+      ],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": null
+    },
+    {
       "ticker": "NVDA.US",
       "name": "NVIDIA",
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 150.57,
-      "hotness": 1.117,
+      "hotness": 1.129,
       "ret_60": -0.325,
       "pct_high_250": 0.63,
       "ma_aligned": 0,
@@ -5591,7 +5519,7 @@
       "sub_industry": "Diagnostics & Research",
       "sector": "Health Care",
       "close": 694.51,
-      "hotness": 1.083,
+      "hotness": 1.104,
       "ret_60": 0.148,
       "pct_high_250": 0.962,
       "ma_aligned": 0,
@@ -5656,7 +5584,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 171.8,
-      "hotness": 1.076,
+      "hotness": 1.088,
       "ret_60": 0.186,
       "pct_high_250": 0.964,
       "ma_aligned": 1,
@@ -5717,28 +5645,28 @@
       "name": "Astellas Pharma",
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
-      "close": 18.585,
-      "hotness": 1.069,
-      "ret_60": 0.273,
-      "pct_high_250": 1.0,
+      "close": 18.476,
+      "hotness": 1.071,
+      "ret_60": 0.253,
+      "pct_high_250": 0.996,
       "ma_aligned": 1,
       "days_below_ma10": 0,
-      "sata_d": 10,
+      "sata_d": 9,
       "sata_w": 10,
       "stage": "2",
       "sub": "2C",
-      "sub_days": 18,
+      "sub_days": 19,
       "sub_hist": [
         [
-          18,
+          19,
           "2A→2C"
         ],
         [
-          29,
+          30,
           "2C→2A"
         ],
         [
-          290,
+          291,
           "2B→2C"
         ]
       ],
@@ -5756,7 +5684,7 @@
       "sub_industry": "Credit Svc",
       "sector": "Financials",
       "close": 666.83,
-      "hotness": 1.033,
+      "hotness": 1.044,
       "ret_60": 0.177,
       "pct_high_250": 0.991,
       "ma_aligned": 0,
@@ -5818,7 +5746,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 477.52,
-      "hotness": 0.997,
+      "hotness": 1.002,
       "ret_60": 0.227,
       "pct_high_250": 0.99,
       "ma_aligned": 1,
@@ -5880,7 +5808,7 @@
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 1001.37,
-      "hotness": 0.972,
+      "hotness": 0.963,
       "ret_60": 0.241,
       "pct_high_250": 1.0,
       "ma_aligned": 1,
@@ -5942,7 +5870,7 @@
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 467.11,
-      "hotness": 0.912,
+      "hotness": 0.924,
       "ret_60": -0.048,
       "pct_high_250": 0.842,
       "ma_aligned": 0,
@@ -6008,7 +5936,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 54.12,
-      "hotness": 0.889,
+      "hotness": 0.894,
       "ret_60": 0.263,
       "pct_high_250": 0.99,
       "ma_aligned": 1,
@@ -6065,50 +5993,12 @@
       ]
     },
     {
-      "ticker": "9983.JP",
-      "name": "Fast Retailing",
-      "sub_industry": "Apparel Retail",
-      "sector": "Consumer Discretionary",
-      "close": 491.052,
-      "hotness": 0.887,
-      "ret_60": 0.122,
-      "pct_high_250": 0.905,
-      "ma_aligned": 1,
-      "days_below_ma10": 1,
-      "sata_d": 8,
-      "sata_w": 8,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 7,
-      "sub_hist": [
-        [
-          7,
-          "2A→2C"
-        ],
-        [
-          12,
-          "2C→2A"
-        ],
-        [
-          36,
-          "2A→2C"
-        ]
-      ],
-      "stage_days": 50,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null
-    },
-    {
       "ticker": "PM.US",
       "name": "Philip Morris Intl I…",
       "sub_industry": "Tobacco",
       "sector": "Consumer Staples",
       "close": 188.05,
-      "hotness": 0.872,
+      "hotness": 0.876,
       "ret_60": 0.021,
       "pct_high_250": 0.89,
       "ma_aligned": 0,
@@ -6168,12 +6058,50 @@
       ]
     },
     {
+      "ticker": "9983.JP",
+      "name": "Fast Retailing",
+      "sub_industry": "Apparel Retail",
+      "sector": "Consumer Discretionary",
+      "close": 489.614,
+      "hotness": 0.858,
+      "ret_60": 0.16,
+      "pct_high_250": 0.904,
+      "ma_aligned": 1,
+      "days_below_ma10": 2,
+      "sata_d": 7,
+      "sata_w": 8,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 8,
+      "sub_hist": [
+        [
+          8,
+          "2A→2C"
+        ],
+        [
+          13,
+          "2C→2A"
+        ],
+        [
+          37,
+          "2A→2C"
+        ]
+      ],
+      "stage_days": 51,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null
+    },
+    {
       "ticker": "CME.US",
       "name": "CME",
       "sub_industry": "Fin Data & Stock Exchanges",
       "sector": "Financials",
       "close": 317.08,
-      "hotness": 0.835,
+      "hotness": 0.847,
       "ret_60": 0.154,
       "pct_high_250": 0.98,
       "ma_aligned": 1,
@@ -6235,7 +6163,7 @@
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 376.05,
-      "hotness": 0.832,
+      "hotness": 0.842,
       "ret_60": -0.134,
       "pct_high_250": 0.774,
       "ma_aligned": 0,
@@ -6363,7 +6291,7 @@
       "sub_industry": "Oil & Gas Refg & Mktg",
       "sector": "Energy",
       "close": 251.23,
-      "hotness": 0.736,
+      "hotness": 0.747,
       "ret_60": -0.032,
       "pct_high_250": 0.849,
       "ma_aligned": 0,
@@ -6423,78 +6351,12 @@
       ]
     },
     {
-      "ticker": "MPC.US",
-      "name": "Marathon Petroleum",
-      "sub_industry": "Oil & Gas Refg & Mktg",
-      "sector": "Energy",
-      "close": 375.78,
-      "hotness": 0.719,
-      "ret_60": -0.057,
-      "pct_high_250": 0.777,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 4,
-      "sata_w": 4,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 171,
-      "sub_hist": [
-        [
-          171,
-          "2A→2C"
-        ],
-        [
-          190,
-          "2C→2A"
-        ],
-        [
-          196,
-          "2A→2C"
-        ]
-      ],
-      "stage_days": 386,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "减速",
-        "顶背离",
-        "周MACD死叉"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        53.5,
-        8.5,
-        -0.1,
-        1.3
-      ],
-      "profit_yoy4": [
-        322.5,
-        790.5,
-        313.7,
-        120.3
-      ],
-      "roe4": [
-        28.7,
-        3.0,
-        8.9,
-        8.1
-      ]
-    },
-    {
       "ticker": "DHT.US",
       "name": "DHT",
       "sub_industry": "Oil & Gas Midstream",
       "sector": "Energy",
       "close": 21.95,
-      "hotness": 0.719,
+      "hotness": 0.736,
       "ret_60": 0.11,
       "pct_high_250": 0.885,
       "ma_aligned": 0,
@@ -6555,44 +6417,70 @@
       ]
     },
     {
-      "ticker": "8001.JP",
-      "name": "Itochu",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 14.673,
-      "hotness": 0.702,
-      "ret_60": 0.105,
-      "pct_high_250": 0.978,
+      "ticker": "MPC.US",
+      "name": "Marathon Petroleum",
+      "sub_industry": "Oil & Gas Refg & Mktg",
+      "sector": "Energy",
+      "close": 375.78,
+      "hotness": 0.724,
+      "ret_60": -0.057,
+      "pct_high_250": 0.777,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 7,
-      "sata_w": 9,
+      "sata_d": 4,
+      "sata_w": 4,
       "stage": "2",
       "sub": "2C",
-      "sub_days": 46,
+      "sub_days": 171,
       "sub_hist": [
         [
-          46,
+          171,
           "2A→2C"
         ],
         [
-          57,
+          190,
           "2C→2A"
         ],
         [
-          88,
-          "4→2C"
+          196,
+          "2A→2C"
         ]
       ],
-      "stage_days": 88,
+      "stage_days": 386,
       "prov": false,
       "t12": null,
       "marks": [
-        "减速"
+        "减速",
+        "顶背离",
+        "周MACD死叉"
       ],
       "stage_v1": "2",
       "sub_v1": "2B",
-      "t34": null
+      "t34": null,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        53.5,
+        8.5,
+        -0.1,
+        1.3
+      ],
+      "profit_yoy4": [
+        322.5,
+        790.5,
+        313.7,
+        120.3
+      ],
+      "roe4": [
+        28.7,
+        3.0,
+        8.9,
+        8.1
+      ]
     },
     {
       "ticker": "JNJ.US",
@@ -6600,7 +6488,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 264.38,
-      "hotness": 0.685,
+      "hotness": 0.694,
       "ret_60": -0.005,
       "pct_high_250": 0.93,
       "ma_aligned": 0,
@@ -6660,12 +6548,76 @@
       ]
     },
     {
+      "ticker": "LIN.US",
+      "name": "Linde",
+      "sub_industry": "Specialty Chemicals",
+      "sector": "Mat",
+      "close": 528.14,
+      "hotness": 0.682,
+      "ret_60": 0.135,
+      "pct_high_250": 0.972,
+      "ma_aligned": 1,
+      "days_below_ma10": 0,
+      "sata_d": 8,
+      "sata_w": 9,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 20,
+      "sub_hist": [
+        [
+          20,
+          "2A→2C"
+        ],
+        [
+          27,
+          "2C→2A"
+        ],
+        [
+          34,
+          "4→2C"
+        ]
+      ],
+      "stage_days": 34,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "顶背离"
+      ],
+      "stage_v1": "2",
+      "sub_v1": "2A",
+      "t34": null,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        9.3,
+        8.2,
+        5.8,
+        3.1
+      ],
+      "profit_yoy4": [
+        9.2,
+        11.0,
+        -11.3,
+        24.5
+      ],
+      "roe4": [
+        5.0,
+        4.8,
+        4.0,
+        5.0
+      ]
+    },
+    {
       "ticker": "VLO.US",
       "name": "Valero",
       "sub_industry": "Oil & Gas Refg & Mktg",
       "sector": "Energy",
       "close": 356.86,
-      "hotness": 0.671,
+      "hotness": 0.679,
       "ret_60": -0.079,
       "pct_high_250": 0.779,
       "ma_aligned": 0,
@@ -6726,76 +6678,12 @@
       ]
     },
     {
-      "ticker": "LIN.US",
-      "name": "Linde",
-      "sub_industry": "Specialty Chemicals",
-      "sector": "Mat",
-      "close": 528.14,
-      "hotness": 0.668,
-      "ret_60": 0.135,
-      "pct_high_250": 0.972,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "sata_d": 8,
-      "sata_w": 9,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 20,
-      "sub_hist": [
-        [
-          20,
-          "2A→2C"
-        ],
-        [
-          27,
-          "2C→2A"
-        ],
-        [
-          34,
-          "4→2C"
-        ]
-      ],
-      "stage_days": 34,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "顶背离"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "2A",
-      "t34": null,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        9.3,
-        8.2,
-        5.8,
-        3.1
-      ],
-      "profit_yoy4": [
-        9.2,
-        11.0,
-        -11.3,
-        24.5
-      ],
-      "roe4": [
-        5.0,
-        4.8,
-        4.0,
-        5.0
-      ]
-    },
-    {
       "ticker": "AMZN.US",
       "name": "Amazon",
       "sub_industry": "Internet Retail",
       "sector": "Consumer Discretionary",
       "close": 258.78,
-      "hotness": 0.652,
+      "hotness": 0.661,
       "ret_60": 0.025,
       "pct_high_250": 0.911,
       "ma_aligned": 0,
@@ -6860,7 +6748,7 @@
       "sub_industry": "Oil & Gas Midstream",
       "sector": "Energy",
       "close": 46.9,
-      "hotness": 0.639,
+      "hotness": 0.653,
       "ret_60": 0.06,
       "pct_high_250": 0.792,
       "ma_aligned": 0,
@@ -6926,7 +6814,7 @@
       "sub_industry": "Ins - Property & Casualty",
       "sector": "Financials",
       "close": 228.37,
-      "hotness": 0.628,
+      "hotness": 0.64,
       "ret_60": 0.06,
       "pct_high_250": 0.955,
       "ma_aligned": 0,
@@ -6959,12 +6847,114 @@
       "t34": null
     },
     {
+      "ticker": "8001.JP",
+      "name": "Itochu",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 14.622,
+      "hotness": 0.586,
+      "ret_60": 0.076,
+      "pct_high_250": 0.977,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 7,
+      "sata_w": 9,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 47,
+      "sub_hist": [
+        [
+          47,
+          "2A→2C"
+        ],
+        [
+          58,
+          "2C→2A"
+        ],
+        [
+          89,
+          "4→2C"
+        ]
+      ],
+      "stage_days": 89,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "减速"
+      ],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null
+    },
+    {
+      "ticker": "TSLA.US",
+      "name": "Tesla",
+      "sub_industry": "Auto Mfr",
+      "sector": "Consumer Discretionary",
+      "close": 424.76,
+      "hotness": 0.584,
+      "ret_60": 0.155,
+      "pct_high_250": 0.867,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 9,
+      "sata_w": 8,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 4,
+      "sub_hist": [
+        [
+          4,
+          "4+→2C"
+        ],
+        [
+          5,
+          "4→4+"
+        ],
+        [
+          6,
+          "4+→4"
+        ]
+      ],
+      "stage_days": 4,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "2",
+      "sub_v1": "2A",
+      "t34": null,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        25.5,
+        15.8,
+        -3.1,
+        11.6
+      ],
+      "profit_yoy4": [
+        -4.9,
+        16.6,
+        -60.5,
+        -36.8
+      ],
+      "roe4": [
+        1.3,
+        0.6,
+        1.0,
+        1.7
+      ]
+    },
+    {
       "ticker": "MPWR.US",
       "name": "Monolithic Power Sys",
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 1458.09,
-      "hotness": 0.581,
+      "hotness": 0.579,
       "ret_60": 0.213,
       "pct_high_250": 0.865,
       "ma_aligned": 0,
@@ -7024,74 +7014,12 @@
       ]
     },
     {
-      "ticker": "TSLA.US",
-      "name": "Tesla",
-      "sub_industry": "Auto Mfr",
-      "sector": "Consumer Discretionary",
-      "close": 424.76,
-      "hotness": 0.571,
-      "ret_60": 0.155,
-      "pct_high_250": 0.867,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 9,
-      "sata_w": 8,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 4,
-      "sub_hist": [
-        [
-          4,
-          "4+→2C"
-        ],
-        [
-          5,
-          "4→4+"
-        ],
-        [
-          6,
-          "4+→4"
-        ]
-      ],
-      "stage_days": 4,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "2",
-      "sub_v1": "2A",
-      "t34": null,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        25.5,
-        15.8,
-        -3.1,
-        11.6
-      ],
-      "profit_yoy4": [
-        -4.9,
-        16.6,
-        -60.5,
-        -36.8
-      ],
-      "roe4": [
-        1.3,
-        0.6,
-        1.0,
-        1.7
-      ]
-    },
-    {
       "ticker": "INSW.US",
       "name": "Intl Seaways",
       "sub_industry": "Oil & Gas Midstream",
       "sector": "Energy",
       "close": 103.88,
-      "hotness": 0.56,
+      "hotness": 0.569,
       "ret_60": 0.043,
       "pct_high_250": 0.831,
       "ma_aligned": 0,
@@ -7157,7 +7085,7 @@
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 532.75,
-      "hotness": 0.554,
+      "hotness": 0.564,
       "ret_60": 0.022,
       "pct_high_250": 0.944,
       "ma_aligned": 0,
@@ -7222,7 +7150,7 @@
       "sub_industry": "Restaurants",
       "sector": "Consumer Discretionary",
       "close": 281.0,
-      "hotness": 0.506,
+      "hotness": 0.516,
       "ret_60": 0.116,
       "pct_high_250": 0.846,
       "ma_aligned": 0,
@@ -7282,52 +7210,12 @@
       ]
     },
     {
-      "ticker": "8058.JP",
-      "name": "Mitsubishi",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 33.702,
-      "hotness": 0.494,
-      "ret_60": 0.13,
-      "pct_high_250": 0.934,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 9,
-      "sata_w": 9,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 6,
-      "sub_hist": [
-        [
-          6,
-          "2A→2C"
-        ],
-        [
-          8,
-          "2C→2A"
-        ],
-        [
-          26,
-          "3→2C"
-        ]
-      ],
-      "stage_days": 26,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "减速"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "2A",
-      "t34": null
-    },
-    {
       "ticker": "PFE.US",
       "name": "Pfizer",
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 28.32,
-      "hotness": 0.494,
+      "hotness": 0.505,
       "ret_60": 0.034,
       "pct_high_250": 0.933,
       "ma_aligned": 0,
@@ -7387,12 +7275,52 @@
       ]
     },
     {
+      "ticker": "4901.JP",
+      "name": "Fujifilm",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 24.465,
+      "hotness": 0.502,
+      "ret_60": 0.199,
+      "pct_high_250": 1.0,
+      "ma_aligned": 1,
+      "days_below_ma10": 0,
+      "sata_d": 10,
+      "sata_w": 10,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 19,
+      "sub_hist": [
+        [
+          19,
+          "2A→2C"
+        ],
+        [
+          21,
+          "2C→2A"
+        ],
+        [
+          48,
+          "3→2C"
+        ]
+      ],
+      "stage_days": 48,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "顶背离"
+      ],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null
+    },
+    {
       "ticker": "FTNT.US",
       "name": "Fortinet",
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 164.58,
-      "hotness": 0.488,
+      "hotness": 0.495,
       "ret_60": 0.047,
       "pct_high_250": 0.845,
       "ma_aligned": 0,
@@ -7448,6 +7376,70 @@
         48.0,
         51.3,
         33.9
+      ]
+    },
+    {
+      "ticker": "DHR.US",
+      "name": "Danaher",
+      "sub_industry": "Diagnostics & Research",
+      "sector": "Health Care",
+      "close": 228.38,
+      "hotness": 0.49,
+      "ret_60": 0.117,
+      "pct_high_250": 0.949,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 7,
+      "sata_w": 6,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 50,
+      "sub_hist": [
+        [
+          50,
+          "4+→2C"
+        ],
+        [
+          55,
+          "4→4+"
+        ],
+        [
+          61,
+          "2A→4"
+        ]
+      ],
+      "stage_days": 50,
+      "prov": false,
+      "t12": 292,
+      "marks": [
+        "减速"
+      ],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        5.5,
+        3.7,
+        4.6,
+        4.4
+      ],
+      "profit_yoy4": [
+        56.8,
+        7.9,
+        10.2,
+        11.0
+      ],
+      "roe4": [
+        1.6,
+        2.0,
+        2.3,
+        1.8
       ]
     },
     {
@@ -7513,76 +7505,12 @@
       ]
     },
     {
-      "ticker": "DHR.US",
-      "name": "Danaher",
-      "sub_industry": "Diagnostics & Research",
-      "sector": "Health Care",
-      "close": 228.38,
-      "hotness": 0.479,
-      "ret_60": 0.117,
-      "pct_high_250": 0.949,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 7,
-      "sata_w": 6,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 50,
-      "sub_hist": [
-        [
-          50,
-          "4+→2C"
-        ],
-        [
-          55,
-          "4→4+"
-        ],
-        [
-          61,
-          "2A→4"
-        ]
-      ],
-      "stage_days": 50,
-      "prov": false,
-      "t12": 292,
-      "marks": [
-        "减速"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        5.5,
-        3.7,
-        4.6,
-        4.4
-      ],
-      "profit_yoy4": [
-        56.8,
-        7.9,
-        10.2,
-        11.0
-      ],
-      "roe4": [
-        1.6,
-        2.0,
-        2.3,
-        1.8
-      ]
-    },
-    {
       "ticker": "DELL.US",
       "name": "Dell Tech, Inc. Clas…",
       "sub_industry": "Computer Hardware",
       "sector": "Info Tech",
       "close": 376.18,
-      "hotness": 0.474,
+      "hotness": 0.482,
       "ret_60": -0.296,
       "pct_high_250": 0.64,
       "ma_aligned": 0,
@@ -7647,7 +7575,7 @@
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
       "close": 170.78,
-      "hotness": 0.467,
+      "hotness": 0.476,
       "ret_60": 0.195,
       "pct_high_250": 0.93,
       "ma_aligned": 0,
@@ -7707,12 +7635,74 @@
       ]
     },
     {
+      "ticker": "BE.US",
+      "name": "Bloom Energy Corp Cl…",
+      "sub_industry": "Electrical Equip & Parts",
+      "sector": "Industrials",
+      "close": 227.18,
+      "hotness": 0.453,
+      "ret_60": -0.156,
+      "pct_high_250": 0.657,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 3,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 6,
+      "sub_hist": [
+        [
+          6,
+          "3-→4"
+        ],
+        [
+          9,
+          "2C→3-"
+        ],
+        [
+          19,
+          "3-→2C"
+        ]
+      ],
+      "stage_days": 6,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "4A",
+      "t34": 6,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        165.5,
+        -30.8,
+        35.9,
+        57.1
+      ],
+      "profit_yoy4": [
+        560.6,
+        396.7,
+        -99.0,
+        -57.0
+      ],
+      "roe4": [
+        15.5,
+        8.4,
+        null,
+        -3.7
+      ]
+    },
+    {
       "ticker": "EQIX.US",
       "name": "Equinix",
       "sub_industry": "REIT - Specialty",
       "sector": "Real Estate",
       "close": 1016.84,
-      "hotness": 0.443,
+      "hotness": 0.447,
       "ret_60": -0.02,
       "pct_high_250": 0.92,
       "ma_aligned": 0,
@@ -7772,74 +7762,12 @@
       ]
     },
     {
-      "ticker": "BE.US",
-      "name": "Bloom Energy Corp Cl…",
-      "sub_industry": "Electrical Equip & Parts",
-      "sector": "Industrials",
-      "close": 227.18,
-      "hotness": 0.443,
-      "ret_60": -0.156,
-      "pct_high_250": 0.657,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 2,
-      "sata_w": 3,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 6,
-      "sub_hist": [
-        [
-          6,
-          "3-→4"
-        ],
-        [
-          9,
-          "2C→3-"
-        ],
-        [
-          19,
-          "3-→2C"
-        ]
-      ],
-      "stage_days": 6,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "4A",
-      "t34": 6,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        165.5,
-        -30.8,
-        35.9,
-        57.1
-      ],
-      "profit_yoy4": [
-        560.6,
-        396.7,
-        -99.0,
-        -57.0
-      ],
-      "roe4": [
-        15.5,
-        8.4,
-        null,
-        -3.7
-      ]
-    },
-    {
       "ticker": "SDGR.US",
       "name": "Schrodinger",
       "sub_industry": "Health Info Svc",
       "sector": "Health Care",
       "close": 25.5,
-      "hotness": 0.437,
+      "hotness": 0.443,
       "ret_60": 0.328,
       "pct_high_250": 0.764,
       "ma_aligned": 0,
@@ -7904,7 +7832,7 @@
       "sub_industry": "Tobacco",
       "sector": "Consumer Staples",
       "close": 77.13,
-      "hotness": 0.416,
+      "hotness": 0.431,
       "ret_60": 0.154,
       "pct_high_250": 0.978,
       "ma_aligned": 0,
@@ -7963,52 +7891,12 @@
       ]
     },
     {
-      "ticker": "4901.JP",
-      "name": "Fujifilm",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 24.242,
-      "hotness": 0.414,
-      "ret_60": 0.179,
-      "pct_high_250": 1.0,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "sata_d": 10,
-      "sata_w": 10,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 18,
-      "sub_hist": [
-        [
-          18,
-          "2A→2C"
-        ],
-        [
-          20,
-          "2C→2A"
-        ],
-        [
-          47,
-          "3→2C"
-        ]
-      ],
-      "stage_days": 47,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "顶背离"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null
-    },
-    {
       "ticker": "META.US",
       "name": "Meta Platforms",
       "sub_industry": "Internet Content & Info",
       "sector": "Comm Svc",
       "close": 627.51,
-      "hotness": 0.409,
+      "hotness": 0.421,
       "ret_60": -0.039,
       "pct_high_250": 0.807,
       "ma_aligned": 0,
@@ -8070,7 +7958,7 @@
       "sub_industry": "Comm Equip",
       "sector": "Info Tech",
       "close": 48.01,
-      "hotness": 0.399,
+      "hotness": 0.409,
       "ret_60": -0.183,
       "pct_high_250": 0.654,
       "ma_aligned": 0,
@@ -8134,7 +8022,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 142.75,
-      "hotness": 0.379,
+      "hotness": 0.389,
       "ret_60": -0.027,
       "pct_high_250": 0.918,
       "ma_aligned": 0,
@@ -8194,18 +8082,18 @@
       ]
     },
     {
-      "ticker": "6988.JP",
-      "name": "Nitto Denko",
-      "sub_industry": "Specialty Chemicals",
-      "sector": "Mat",
-      "close": 23.776,
-      "hotness": 0.363,
-      "ret_60": 0.114,
-      "pct_high_250": 1.0,
-      "ma_aligned": 1,
+      "ticker": "8058.JP",
+      "name": "Mitsubishi",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 33.111,
+      "hotness": 0.368,
+      "ret_60": 0.068,
+      "pct_high_250": 0.919,
+      "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 10,
-      "sata_w": 10,
+      "sata_d": 8,
+      "sata_w": 9,
       "stage": "2",
       "sub": "2C",
       "sub_days": 7,
@@ -8215,21 +8103,85 @@
           "2A→2C"
         ],
         [
-          8,
+          9,
           "2C→2A"
         ],
         [
-          31,
-          "2B→2C"
+          27,
+          "3→2C"
         ]
       ],
-      "stage_days": 43,
+      "stage_days": 27,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "减速"
+      ],
+      "stage_v1": "2",
+      "sub_v1": "2A",
+      "t34": null
+    },
+    {
+      "ticker": "ISRG.US",
+      "name": "Intuitive Surgical",
+      "sub_industry": "Medical Instr & Supplies",
+      "sector": "Health Care",
+      "close": 419.0,
+      "hotness": 0.368,
+      "ret_60": 0.186,
+      "pct_high_250": 0.707,
+      "ma_aligned": 0,
+      "days_below_ma10": 1,
+      "sata_d": 4,
+      "sata_w": 4,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 11,
+      "sub_hist": [
+        [
+          11,
+          "2A→4"
+        ],
+        [
+          21,
+          "4→2A"
+        ],
+        [
+          24,
+          "4+→4"
+        ]
+      ],
+      "stage_days": 11,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null
+      "sub_v1": "2A",
+      "t34": 193,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        18.5,
+        23.0,
+        18.8,
+        22.9
+      ],
+      "profit_yoy4": [
+        24.3,
+        17.6,
+        15.9,
+        24.7
+      ],
+      "roe4": [
+        4.6,
+        4.7,
+        4.6,
+        4.1
+      ]
     },
     {
       "ticker": "SNOW.US",
@@ -8237,7 +8189,7 @@
       "sub_industry": "Software - Appl",
       "sector": "Info Tech",
       "close": 283.61,
-      "hotness": 0.357,
+      "hotness": 0.367,
       "ret_60": -0.144,
       "pct_high_250": 0.769,
       "ma_aligned": 0,
@@ -8298,174 +8250,12 @@
       ]
     },
     {
-      "ticker": "4062.JP",
-      "name": "Ibiden",
-      "sub_industry": "Electronic Comp",
-      "sector": "Info Tech",
-      "close": 40.633,
-      "hotness": 0.355,
-      "ret_60": -0.352,
-      "pct_high_250": 0.495,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 4,
-      "sub_hist": [
-        [
-          4,
-          "2C→4"
-        ],
-        [
-          10,
-          "3-→2C"
-        ],
-        [
-          20,
-          "2C→3-"
-        ]
-      ],
-      "stage_days": 4,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "t34": null
-    },
-    {
-      "ticker": "ISRG.US",
-      "name": "Intuitive Surgical",
-      "sub_industry": "Medical Instr & Supplies",
-      "sector": "Health Care",
-      "close": 419.0,
-      "hotness": 0.354,
-      "ret_60": 0.186,
-      "pct_high_250": 0.707,
-      "ma_aligned": 0,
-      "days_below_ma10": 1,
-      "sata_d": 4,
-      "sata_w": 4,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 11,
-      "sub_hist": [
-        [
-          11,
-          "2A→4"
-        ],
-        [
-          21,
-          "4→2A"
-        ],
-        [
-          24,
-          "4+→4"
-        ]
-      ],
-      "stage_days": 11,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "2",
-      "sub_v1": "2A",
-      "t34": 193,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        18.5,
-        23.0,
-        18.8,
-        22.9
-      ],
-      "profit_yoy4": [
-        24.3,
-        17.6,
-        15.9,
-        24.7
-      ],
-      "roe4": [
-        4.6,
-        4.7,
-        4.6,
-        4.1
-      ]
-    },
-    {
-      "ticker": "ICE.US",
-      "name": "Intercontinental Exc…",
-      "sub_industry": "Fin Data & Stock Exchanges",
-      "sector": "Financials",
-      "close": 176.66,
-      "hotness": 0.345,
-      "ret_60": 0.133,
-      "pct_high_250": 0.978,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "sata_d": 9,
-      "sata_w": 8,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 43,
-      "sub_hist": [
-        [
-          43,
-          "2A→2C"
-        ],
-        [
-          44,
-          "2C→2A"
-        ],
-        [
-          48,
-          "4→2C"
-        ]
-      ],
-      "stage_days": 48,
-      "prov": false,
-      "t12": 218,
-      "marks": [],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        10.7,
-        13.5,
-        3.7,
-        -0.9
-      ],
-      "profit_yoy4": [
-        12.6,
-        77.3,
-        21.9,
-        24.2
-      ],
-      "roe4": [
-        3.2,
-        4.8,
-        3.0,
-        2.9
-      ]
-    },
-    {
       "ticker": "GEV.US",
       "name": "GE Vernova",
       "sub_industry": "Specialty Indl Mach",
       "sector": "Industrials",
       "close": 841.39,
-      "hotness": 0.337,
+      "hotness": 0.352,
       "ret_60": -0.115,
       "pct_high_250": 0.717,
       "ma_aligned": 0,
@@ -8522,12 +8312,112 @@
       ]
     },
     {
+      "ticker": "4062.JP",
+      "name": "Ibiden",
+      "sub_industry": "Electronic Comp",
+      "sector": "Info Tech",
+      "close": 37.56,
+      "hotness": 0.352,
+      "ret_60": -0.386,
+      "pct_high_250": 0.458,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 1,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 5,
+      "sub_hist": [
+        [
+          5,
+          "2C→4"
+        ],
+        [
+          11,
+          "3-→2C"
+        ],
+        [
+          21,
+          "2C→3-"
+        ]
+      ],
+      "stage_days": 5,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": null
+    },
+    {
+      "ticker": "ICE.US",
+      "name": "Intercontinental Exc…",
+      "sub_industry": "Fin Data & Stock Exchanges",
+      "sector": "Financials",
+      "close": 176.66,
+      "hotness": 0.349,
+      "ret_60": 0.133,
+      "pct_high_250": 0.978,
+      "ma_aligned": 1,
+      "days_below_ma10": 0,
+      "sata_d": 9,
+      "sata_w": 8,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 43,
+      "sub_hist": [
+        [
+          43,
+          "2A→2C"
+        ],
+        [
+          44,
+          "2C→2A"
+        ],
+        [
+          48,
+          "4→2C"
+        ]
+      ],
+      "stage_days": 48,
+      "prov": false,
+      "t12": 218,
+      "marks": [],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        10.7,
+        13.5,
+        3.7,
+        -0.9
+      ],
+      "profit_yoy4": [
+        12.6,
+        77.3,
+        21.9,
+        24.2
+      ],
+      "roe4": [
+        3.2,
+        4.8,
+        3.0,
+        2.9
+      ]
+    },
+    {
       "ticker": "TLN.US",
       "name": "Talen Energy",
       "sub_industry": "Utilities - Independent Po…",
       "sector": "Utilities",
       "close": 398.27,
-      "hotness": 0.314,
+      "hotness": 0.32,
       "ret_60": 0.246,
       "pct_high_250": 0.909,
       "ma_aligned": 1,
@@ -8589,7 +8479,7 @@
       "sub_industry": "Specialty Chemicals",
       "sector": "Mat",
       "close": 323.63,
-      "hotness": 0.308,
+      "hotness": 0.319,
       "ret_60": 0.103,
       "pct_high_250": 1.0,
       "ma_aligned": 1,
@@ -8646,74 +8536,12 @@
       ]
     },
     {
-      "ticker": "TJX.US",
-      "name": "TJX Companies",
-      "sub_industry": "Apparel Retail",
-      "sector": "Consumer Discretionary",
-      "close": 137.53,
-      "hotness": 0.305,
-      "ret_60": 0.094,
-      "pct_high_250": 0.822,
-      "ma_aligned": 0,
-      "days_below_ma10": 4,
-      "sata_d": 2,
-      "sata_w": 2,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 4,
-      "sub_hist": [
-        [
-          4,
-          "4+→4"
-        ],
-        [
-          9,
-          "4→4+"
-        ],
-        [
-          20,
-          "4+→4"
-        ]
-      ],
-      "stage_days": 75,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": null,
-      "fund_periods": [
-        "202608",
-        "202605",
-        "202601",
-        "202511"
-      ],
-      "sales_yoy4": [
-        5.4,
-        9.2,
-        8.5,
-        7.5
-      ],
-      "profit_yoy4": [
-        22.3,
-        28.6,
-        26.8,
-        11.2
-      ],
-      "roe4": [
-        14.4,
-        12.9,
-        18.1,
-        15.8
-      ]
-    },
-    {
       "ticker": "ORLY.US",
       "name": "O’Reilly Auto",
       "sub_industry": "Auto Parts",
       "sector": "Consumer Discretionary",
       "close": 90.85,
-      "hotness": 0.305,
+      "hotness": 0.315,
       "ret_60": 0.055,
       "pct_high_250": 0.896,
       "ma_aligned": 1,
@@ -8770,12 +8598,112 @@
       ]
     },
     {
+      "ticker": "6988.JP",
+      "name": "Nitto Denko",
+      "sub_industry": "Specialty Chemicals",
+      "sector": "Mat",
+      "close": 23.075,
+      "hotness": 0.315,
+      "ret_60": 0.082,
+      "pct_high_250": 0.972,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 9,
+      "sata_w": 9,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 8,
+      "sub_hist": [
+        [
+          8,
+          "2A→2C"
+        ],
+        [
+          9,
+          "2C→2A"
+        ],
+        [
+          32,
+          "2B→2C"
+        ]
+      ],
+      "stage_days": 44,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null
+    },
+    {
+      "ticker": "TJX.US",
+      "name": "TJX Companies",
+      "sub_industry": "Apparel Retail",
+      "sector": "Consumer Discretionary",
+      "close": 137.53,
+      "hotness": 0.311,
+      "ret_60": 0.094,
+      "pct_high_250": 0.822,
+      "ma_aligned": 0,
+      "days_below_ma10": 4,
+      "sata_d": 2,
+      "sata_w": 2,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 4,
+      "sub_hist": [
+        [
+          4,
+          "4+→4"
+        ],
+        [
+          9,
+          "4→4+"
+        ],
+        [
+          20,
+          "4+→4"
+        ]
+      ],
+      "stage_days": 75,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": null,
+      "fund_periods": [
+        "202608",
+        "202605",
+        "202601",
+        "202511"
+      ],
+      "sales_yoy4": [
+        5.4,
+        9.2,
+        8.5,
+        7.5
+      ],
+      "profit_yoy4": [
+        22.3,
+        28.6,
+        26.8,
+        11.2
+      ],
+      "roe4": [
+        14.4,
+        12.9,
+        18.1,
+        15.8
+      ]
+    },
+    {
       "ticker": "PLTR.US",
       "name": "Palantir",
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 181.77,
-      "hotness": 0.291,
+      "hotness": 0.301,
       "ret_60": 0.072,
       "pct_high_250": 0.87,
       "ma_aligned": 0,
@@ -8834,50 +8762,12 @@
       ]
     },
     {
-      "ticker": "4004.JP",
-      "name": "Resonac",
-      "sub_industry": "Chemicals",
-      "sector": "Mat",
-      "close": 97.092,
-      "hotness": 0.27,
-      "ret_60": 0.012,
-      "pct_high_250": 0.803,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 7,
-      "sata_w": 5,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 16,
-      "sub_hist": [
-        [
-          16,
-          "2C→4"
-        ],
-        [
-          24,
-          "3-→2C"
-        ],
-        [
-          31,
-          "2C→3-"
-        ]
-      ],
-      "stage_days": 16,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "3A",
-      "t34": null
-    },
-    {
       "ticker": "AVGO.US",
       "name": "Broadcom",
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 344.08,
-      "hotness": 0.255,
+      "hotness": 0.267,
       "ret_60": -0.054,
       "pct_high_250": 0.717,
       "ma_aligned": 0,
@@ -8939,7 +8829,7 @@
       "sub_industry": "Internet Content & Info",
       "sector": "Comm Svc",
       "close": 291.71,
-      "hotness": 0.244,
+      "hotness": 0.255,
       "ret_60": -0.118,
       "pct_high_250": 0.725,
       "ma_aligned": 0,
@@ -9001,7 +8891,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 186.27,
-      "hotness": 0.213,
+      "hotness": 0.219,
       "ret_60": 0.187,
       "pct_high_250": 0.9,
       "ma_aligned": 0,
@@ -9061,12 +8951,50 @@
       ]
     },
     {
+      "ticker": "4004.JP",
+      "name": "Resonac",
+      "sub_industry": "Chemicals",
+      "sector": "Mat",
+      "close": 87.26,
+      "hotness": 0.214,
+      "ret_60": -0.09,
+      "pct_high_250": 0.723,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 4,
+      "sata_w": 2,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 17,
+      "sub_hist": [
+        [
+          17,
+          "2C→4"
+        ],
+        [
+          25,
+          "3-→2C"
+        ],
+        [
+          32,
+          "2C→3-"
+        ]
+      ],
+      "stage_days": 17,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "3B",
+      "t34": null
+    },
+    {
       "ticker": "SPCX.US",
       "name": "SpaceX",
       "sub_industry": "Aero & Def",
       "sector": "Comm Svc",
       "close": 138.74,
-      "hotness": 0.16,
+      "hotness": 0.172,
       "ret_60": -0.064,
       "pct_high_250": 0.688,
       "ma_aligned": 0,
@@ -9115,7 +9043,7 @@
       "sub_industry": "Software - Appl",
       "sector": "Info Tech",
       "close": 140.92,
-      "hotness": 0.16,
+      "hotness": 0.167,
       "ret_60": 0.111,
       "pct_high_250": 0.786,
       "ma_aligned": 0,
@@ -9181,7 +9109,7 @@
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 161.45,
-      "hotness": 0.149,
+      "hotness": 0.164,
       "ret_60": -0.313,
       "pct_high_250": 0.51,
       "ma_aligned": 0,
@@ -9243,7 +9171,7 @@
       "sub_industry": "Sci & Tech Instr",
       "sector": "Info Tech",
       "close": 270.04,
-      "hotness": 0.148,
+      "hotness": 0.16,
       "ret_60": -0.11,
       "pct_high_250": 0.633,
       "ma_aligned": 0,
@@ -9305,7 +9233,7 @@
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 761.1,
-      "hotness": 0.144,
+      "hotness": 0.156,
       "ret_60": -0.259,
       "pct_high_250": 0.627,
       "ma_aligned": 0,
@@ -9367,7 +9295,7 @@
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 618.28,
-      "hotness": 0.131,
+      "hotness": 0.148,
       "ret_60": 0.186,
       "pct_high_250": 0.931,
       "ma_aligned": 0,
@@ -9431,7 +9359,7 @@
       "sub_industry": "Capital Markets",
       "sector": "Financials",
       "close": 842.57,
-      "hotness": 0.1,
+      "hotness": 0.121,
       "ret_60": -0.176,
       "pct_high_250": 0.739,
       "ma_aligned": 0,
@@ -9464,54 +9392,12 @@
       "t34": 13
     },
     {
-      "ticker": "JPM.US",
-      "name": "JPMorgan Cha",
-      "sub_industry": "Banks - Div",
-      "sector": "Financials",
-      "close": 320.91,
-      "hotness": 0.094,
-      "ret_60": -0.091,
-      "pct_high_250": 0.883,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 2,
-      "sata_w": 1,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 109,
-      "sub_hist": [
-        [
-          109,
-          "2A→2C"
-        ],
-        [
-          114,
-          "2C→2A"
-        ],
-        [
-          129,
-          "2A→2C"
-        ]
-      ],
-      "stage_days": 172,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "减速",
-        "顶背离",
-        "周MACD死叉"
-      ],
-      "stage_v1": "1",
-      "sub_v1": "3B",
-      "t34": null
-    },
-    {
       "ticker": "TWST.US",
       "name": "Twist Bioscience",
       "sub_industry": "Diagnostics & Research",
       "sector": "Health Care",
       "close": 118.18,
-      "hotness": 0.093,
+      "hotness": 0.105,
       "ret_60": -0.058,
       "pct_high_250": 0.576,
       "ma_aligned": 0,
@@ -9572,36 +9458,78 @@
       ]
     },
     {
+      "ticker": "JPM.US",
+      "name": "JPMorgan Cha",
+      "sub_industry": "Banks - Div",
+      "sector": "Financials",
+      "close": 320.91,
+      "hotness": 0.105,
+      "ret_60": -0.091,
+      "pct_high_250": 0.883,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 1,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 109,
+      "sub_hist": [
+        [
+          109,
+          "2A→2C"
+        ],
+        [
+          114,
+          "2C→2A"
+        ],
+        [
+          129,
+          "2A→2C"
+        ]
+      ],
+      "stage_days": 172,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "减速",
+        "顶背离",
+        "周MACD死叉"
+      ],
+      "stage_v1": "1",
+      "sub_v1": "3B",
+      "t34": null
+    },
+    {
       "ticker": "6920.JP",
       "name": "Lasertec",
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
-      "close": 242.978,
+      "close": 229.26,
       "hotness": 0.089,
-      "ret_60": 0.208,
-      "pct_high_250": 0.683,
+      "ret_60": 0.096,
+      "pct_high_250": 0.645,
       "ma_aligned": 0,
       "days_below_ma10": 0,
       "sata_d": 3,
-      "sata_w": 2,
+      "sata_w": 1,
       "stage": "4",
       "sub": "4",
-      "sub_days": 14,
+      "sub_days": 15,
       "sub_hist": [
         [
-          14,
+          15,
           "2C→4"
         ],
         [
-          25,
+          26,
           "3-→2C"
         ],
         [
-          32,
+          33,
           "2C→3-"
         ]
       ],
-      "stage_days": 14,
+      "stage_days": 15,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -9610,44 +9538,80 @@
       "t34": null
     },
     {
-      "ticker": "8012.JP",
-      "name": "Nagase &",
-      "sub_industry": "Specialty Chemicals",
-      "sector": "Mat",
-      "close": 8.05,
-      "hotness": 0.07,
-      "ret_60": 0.128,
+      "ticker": "4578.JP",
+      "name": "Otsuka",
+      "sub_industry": "Drug Mfr - General",
+      "sector": "Health Care",
+      "close": 82.637,
+      "hotness": 0.087,
+      "ret_60": 0.088,
       "pct_high_250": 1.0,
-      "ma_aligned": 0,
+      "ma_aligned": 1,
       "days_below_ma10": 0,
-      "sata_d": 9,
+      "sata_d": 10,
       "sata_w": 10,
       "stage": "2",
       "sub": "2C",
-      "sub_days": 11,
+      "sub_days": 46,
       "sub_hist": [
         [
-          11,
+          46,
           "2B→2C"
         ],
         [
-          12,
+          47,
           "2C→2B"
         ],
         [
-          17,
-          "3-→2C"
+          48,
+          "2B→2C"
         ]
       ],
-      "stage_days": 17,
+      "stage_days": 302,
       "prov": false,
       "t12": null,
-      "marks": [
-        "周MACD死叉"
-      ],
-      "stage_v1": "3",
-      "sub_v1": "2A",
+      "marks": [],
+      "stage_v1": "2",
+      "sub_v1": "2B",
       "t34": null
+    },
+    {
+      "ticker": "DLR.US",
+      "name": "Digital Realty",
+      "sub_industry": "REIT - Specialty",
+      "sector": "Real Estate",
+      "close": 171.25,
+      "hotness": 0.07,
+      "ret_60": -0.088,
+      "pct_high_250": 0.851,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 31,
+      "sub_hist": [
+        [
+          31,
+          "3→4"
+        ],
+        [
+          32,
+          "3-→3"
+        ],
+        [
+          36,
+          "3→3-"
+        ]
+      ],
+      "stage_days": 31,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": 31
     },
     {
       "ticker": "NVS.US",
@@ -9655,7 +9619,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 154.13,
-      "hotness": 0.064,
+      "hotness": 0.068,
       "ret_60": 0.121,
       "pct_high_250": 0.934,
       "ma_aligned": 0,
@@ -9712,88 +9676,12 @@
       ]
     },
     {
-      "ticker": "DLR.US",
-      "name": "Digital Realty",
-      "sub_industry": "REIT - Specialty",
-      "sector": "Real Estate",
-      "close": 171.25,
-      "hotness": 0.061,
-      "ret_60": -0.088,
-      "pct_high_250": 0.851,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 31,
-      "sub_hist": [
-        [
-          31,
-          "3→4"
-        ],
-        [
-          32,
-          "3-→3"
-        ],
-        [
-          36,
-          "3→3-"
-        ]
-      ],
-      "stage_days": 31,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 31
-    },
-    {
-      "ticker": "4578.JP",
-      "name": "Otsuka",
-      "sub_industry": "Drug Mfr - General",
-      "sector": "Health Care",
-      "close": 81.645,
-      "hotness": 0.043,
-      "ret_60": 0.078,
-      "pct_high_250": 1.0,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "sata_d": 9,
-      "sata_w": 10,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 45,
-      "sub_hist": [
-        [
-          45,
-          "2B→2C"
-        ],
-        [
-          46,
-          "2C→2B"
-        ],
-        [
-          47,
-          "2B→2C"
-        ]
-      ],
-      "stage_days": 302,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null
-    },
-    {
       "ticker": "GE.US",
       "name": "GE Aero",
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 339.54,
-      "hotness": 0.043,
+      "hotness": 0.06,
       "ret_60": 0.045,
       "pct_high_250": 0.892,
       "ma_aligned": 0,
@@ -9857,7 +9745,7 @@
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
       "close": 1368.22,
-      "hotness": 0.041,
+      "hotness": 0.053,
       "ret_60": -0.208,
       "pct_high_250": 0.69,
       "ma_aligned": 0,
@@ -9914,50 +9802,12 @@
       ]
     },
     {
-      "ticker": "5020.JP",
-      "name": "ENEOS",
-      "sub_industry": "Oil & Gas Refg & Mktg",
-      "sector": "Energy",
-      "close": 7.875,
-      "hotness": 0.04,
-      "ret_60": -0.045,
-      "pct_high_250": 0.842,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 19,
-      "sub_hist": [
-        [
-          19,
-          "2C→4"
-        ],
-        [
-          27,
-          "2A→2C"
-        ],
-        [
-          28,
-          "2C→2A"
-        ]
-      ],
-      "stage_days": 19,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": null
-    },
-    {
       "ticker": "RTX.US",
       "name": "RTX",
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 205.49,
-      "hotness": 0.038,
+      "hotness": 0.047,
       "ret_60": 0.044,
       "pct_high_250": 0.915,
       "ma_aligned": 0,
@@ -10019,7 +9869,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 63.13,
-      "hotness": 0.023,
+      "hotness": 0.032,
       "ret_60": -0.01,
       "pct_high_250": 0.937,
       "ma_aligned": 0,
@@ -10078,66 +9928,44 @@
       ]
     },
     {
-      "ticker": "ETN.US",
-      "name": "Eaton",
-      "sub_industry": "Specialty Indl Mach",
-      "sector": "Industrials",
-      "close": 356.01,
-      "hotness": -0.003,
-      "ret_60": -0.14,
-      "pct_high_250": 0.776,
+      "ticker": "8012.JP",
+      "name": "Nagase &",
+      "sub_industry": "Specialty Chemicals",
+      "sector": "Mat",
+      "close": 7.705,
+      "hotness": 0.003,
+      "ret_60": 0.094,
+      "pct_high_250": 0.959,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 17,
+      "sata_d": 9,
+      "sata_w": 9,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 12,
       "sub_hist": [
         [
-          17,
-          "3-→4"
+          12,
+          "2B→2C"
         ],
         [
-          21,
-          "2C→3-"
+          13,
+          "2C→2B"
         ],
         [
-          26,
+          18,
           "3-→2C"
         ]
       ],
-      "stage_days": 17,
+      "stage_days": 18,
       "prov": false,
       "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 17,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
+      "marks": [
+        "周MACD死叉"
       ],
-      "sales_yoy4": [
-        21.4,
-        16.8,
-        13.1,
-        10.1
-      ],
-      "profit_yoy4": [
-        -16.4,
-        -10.2,
-        16.6,
-        0.1
-      ],
-      "roe4": [
-        4.1,
-        4.4,
-        5.9,
-        5.4
-      ]
+      "stage_v1": "3",
+      "sub_v1": "2A",
+      "t34": null
     },
     {
       "ticker": "DECK.US",
@@ -10145,7 +9973,7 @@
       "sub_industry": "Footwear & Accessories",
       "sector": "Consumer Discretionary",
       "close": 80.98,
-      "hotness": -0.017,
+      "hotness": -0.004,
       "ret_60": 0.009,
       "pct_high_250": 0.67,
       "ma_aligned": 0,
@@ -10202,12 +10030,112 @@
       ]
     },
     {
+      "ticker": "ETN.US",
+      "name": "Eaton",
+      "sub_industry": "Specialty Indl Mach",
+      "sector": "Industrials",
+      "close": 356.01,
+      "hotness": -0.007,
+      "ret_60": -0.14,
+      "pct_high_250": 0.776,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 17,
+      "sub_hist": [
+        [
+          17,
+          "3-→4"
+        ],
+        [
+          21,
+          "2C→3-"
+        ],
+        [
+          26,
+          "3-→2C"
+        ]
+      ],
+      "stage_days": 17,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": 17,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        21.4,
+        16.8,
+        13.1,
+        10.1
+      ],
+      "profit_yoy4": [
+        -16.4,
+        -10.2,
+        16.6,
+        0.1
+      ],
+      "roe4": [
+        4.1,
+        4.4,
+        5.9,
+        5.4
+      ]
+    },
+    {
+      "ticker": "5020.JP",
+      "name": "ENEOS",
+      "sub_industry": "Oil & Gas Refg & Mktg",
+      "sector": "Energy",
+      "close": 7.69,
+      "hotness": -0.012,
+      "ret_60": -0.085,
+      "pct_high_250": 0.823,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 1,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 20,
+      "sub_hist": [
+        [
+          20,
+          "2C→4"
+        ],
+        [
+          28,
+          "2A→2C"
+        ],
+        [
+          29,
+          "2C→2A"
+        ]
+      ],
+      "stage_days": 20,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": null
+    },
+    {
       "ticker": "MS.US",
       "name": "Morgan Stanley",
       "sub_industry": "Capital Markets",
       "sector": "Financials",
       "close": 173.73,
-      "hotness": -0.031,
+      "hotness": -0.021,
       "ret_60": -0.188,
       "pct_high_250": 0.769,
       "ma_aligned": 0,
@@ -10245,7 +10173,7 @@
       "sub_industry": "Banks - Div",
       "sector": "Financials",
       "close": 117.62,
-      "hotness": -0.04,
+      "hotness": -0.027,
       "ret_60": -0.142,
       "pct_high_250": 0.816,
       "ma_aligned": 0,
@@ -10283,7 +10211,7 @@
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 54.62,
-      "hotness": -0.072,
+      "hotness": -0.059,
       "ret_60": -0.425,
       "pct_high_250": 0.396,
       "ma_aligned": 0,
@@ -10340,12 +10268,50 @@
       ]
     },
     {
+      "ticker": "BAC.US",
+      "name": "Bank of America",
+      "sub_industry": "Banks - Div",
+      "sector": "Financials",
+      "close": 47.49,
+      "hotness": -0.066,
+      "ret_60": -0.242,
+      "pct_high_250": 0.736,
+      "ma_aligned": 0,
+      "days_below_ma10": 1,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 15,
+      "sub_hist": [
+        [
+          15,
+          "2C→4"
+        ],
+        [
+          101,
+          "2A→2C"
+        ],
+        [
+          102,
+          "2C→2A"
+        ]
+      ],
+      "stage_days": 15,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "3B",
+      "t34": 415
+    },
+    {
       "ticker": "CEG.US",
       "name": "Constellation Energy",
       "sub_industry": "Utilities - Independent Po…",
       "sector": "Utilities",
       "close": 263.5,
-      "hotness": -0.075,
+      "hotness": -0.068,
       "ret_60": -0.102,
       "pct_high_250": 0.7,
       "ma_aligned": 0,
@@ -10402,42 +10368,66 @@
       ]
     },
     {
-      "ticker": "BAC.US",
-      "name": "Bank of America",
-      "sub_industry": "Banks - Div",
-      "sector": "Financials",
-      "close": 47.49,
-      "hotness": -0.077,
-      "ret_60": -0.242,
-      "pct_high_250": 0.736,
+      "ticker": "NBIS.US",
+      "name": "Nebius Group N.V. Cl…",
+      "sub_industry": "Internet Content & Info",
+      "sector": "Info Tech",
+      "close": 114.85,
+      "hotness": -0.086,
+      "ret_60": -0.522,
+      "pct_high_250": 0.401,
       "ma_aligned": 0,
-      "days_below_ma10": 1,
+      "days_below_ma10": 0,
       "sata_d": 0,
       "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 15,
+      "sub_days": 14,
       "sub_hist": [
         [
-          15,
-          "2C→4"
+          14,
+          "3-→4"
         ],
         [
-          101,
-          "2A→2C"
+          20,
+          "2C→3-"
         ],
         [
-          102,
-          "2C→2A"
+          24,
+          "3-→2C"
         ]
       ],
-      "stage_days": 15,
+      "stage_days": 14,
       "prov": false,
       "t12": null,
       "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "3B",
-      "t34": 415
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": 14,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        454.0,
+        683.9,
+        546.9,
+        355.1
+      ],
+      "profit_yoy4": [
+        -132.6,
+        647.3,
+        -87.4,
+        -27.0
+      ],
+      "roe4": [
+        -2.2,
+        10.5,
+        -5.3,
+        -2.8
+      ]
     },
     {
       "ticker": "FNV.US",
@@ -10445,7 +10435,7 @@
       "sub_industry": "Gold",
       "sector": "Mat",
       "close": 262.46,
-      "hotness": -0.096,
+      "hotness": -0.091,
       "ret_60": -0.008,
       "pct_high_250": 0.941,
       "ma_aligned": 0,
@@ -10505,115 +10495,12 @@
       ]
     },
     {
-      "ticker": "9101.JP",
-      "name": "Nippon Yusen Kaisha",
-      "sub_industry": "Marine Shipping",
-      "sector": "Industrials",
-      "close": 43.418,
-      "hotness": -0.101,
-      "ret_60": 0.007,
-      "pct_high_250": 0.924,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 4,
-      "sata_w": 4,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 69,
-      "sub_hist": [
-        [
-          69,
-          "2A→2C"
-        ],
-        [
-          70,
-          "2C→2A"
-        ],
-        [
-          75,
-          "2A→2C"
-        ]
-      ],
-      "stage_days": 205,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "减速",
-        "周MACD死叉"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "2B",
-      "t34": null
-    },
-    {
-      "ticker": "NBIS.US",
-      "name": "Nebius Group N.V. Cl…",
-      "sub_industry": "Internet Content & Info",
-      "sector": "Info Tech",
-      "close": 114.85,
-      "hotness": -0.104,
-      "ret_60": -0.522,
-      "pct_high_250": 0.401,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 14,
-      "sub_hist": [
-        [
-          14,
-          "3-→4"
-        ],
-        [
-          20,
-          "2C→3-"
-        ],
-        [
-          24,
-          "3-→2C"
-        ]
-      ],
-      "stage_days": 14,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 14,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        454.0,
-        683.9,
-        546.9,
-        355.1
-      ],
-      "profit_yoy4": [
-        -132.6,
-        647.3,
-        -87.4,
-        -27.0
-      ],
-      "roe4": [
-        -2.2,
-        10.5,
-        -5.3,
-        -2.8
-      ]
-    },
-    {
       "ticker": "NEM.US",
       "name": "Newmont",
       "sub_industry": "Gold",
       "sector": "Mat",
       "close": 110.84,
-      "hotness": -0.121,
+      "hotness": -0.104,
       "ret_60": -0.137,
       "pct_high_250": 0.824,
       "ma_aligned": 0,
@@ -10675,7 +10562,7 @@
       "sub_industry": "Banks - Div",
       "sector": "Financials",
       "close": 81.06,
-      "hotness": -0.137,
+      "hotness": -0.128,
       "ret_60": -0.091,
       "pct_high_250": 0.86,
       "ma_aligned": 0,
@@ -10708,50 +10595,12 @@
       "t34": 185
     },
     {
-      "ticker": "8035.JP",
-      "name": "Tokyo Electron",
-      "sub_industry": "Semiconductor Equip & Mat",
-      "sector": "Info Tech",
-      "close": 56.999,
-      "hotness": -0.142,
-      "ret_60": -0.13,
-      "pct_high_250": 0.586,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 6,
-      "sub_hist": [
-        [
-          6,
-          "2C→4"
-        ],
-        [
-          10,
-          "3-→2C"
-        ],
-        [
-          20,
-          "2C→3-"
-        ]
-      ],
-      "stage_days": 6,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "3B",
-      "t34": null
-    },
-    {
       "ticker": "SKHY.US",
       "name": "SK hynix",
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 140.42,
-      "hotness": -0.145,
+      "hotness": -0.143,
       "ret_60": -0.284,
       "pct_high_250": 0.716,
       "ma_aligned": 0,
@@ -10800,7 +10649,7 @@
       "sub_industry": "Comm Equip",
       "sector": "Info Tech",
       "close": 612.64,
-      "hotness": -0.154,
+      "hotness": -0.147,
       "ret_60": -0.381,
       "pct_high_250": 0.541,
       "ma_aligned": 0,
@@ -10857,12 +10706,50 @@
       ]
     },
     {
+      "ticker": "8035.JP",
+      "name": "Tokyo Electron",
+      "sub_industry": "Semiconductor Equip & Mat",
+      "sector": "Info Tech",
+      "close": 52.977,
+      "hotness": -0.149,
+      "ret_60": -0.193,
+      "pct_high_250": 0.546,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 7,
+      "sub_hist": [
+        [
+          7,
+          "2C→4"
+        ],
+        [
+          11,
+          "3-→2C"
+        ],
+        [
+          21,
+          "2C→3-"
+        ]
+      ],
+      "stage_days": 7,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "3B",
+      "t34": null
+    },
+    {
       "ticker": "SBLK.US",
       "name": "Star Bulk Carriers",
       "sub_industry": "Marine Shipping",
       "sector": "Industrials",
       "close": 27.65,
-      "hotness": -0.161,
+      "hotness": -0.152,
       "ret_60": -0.08,
       "pct_high_250": 0.883,
       "ma_aligned": 0,
@@ -10927,7 +10814,7 @@
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 374.17,
-      "hotness": -0.172,
+      "hotness": -0.168,
       "ret_60": 0.066,
       "pct_high_250": 0.95,
       "ma_aligned": 0,
@@ -10984,93 +10871,12 @@
       ]
     },
     {
-      "ticker": "6861.JP",
-      "name": "Keyence",
-      "sub_industry": "Sci & Tech Instr",
-      "sector": "Info Tech",
-      "close": 99.174,
-      "hotness": -0.177,
-      "ret_60": 0.027,
-      "pct_high_250": 0.914,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 5,
-      "sata_w": 5,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 14,
-      "sub_hist": [
-        [
-          14,
-          "3-→2C"
-        ],
-        [
-          20,
-          "2C→3-"
-        ],
-        [
-          21,
-          "2B→2C"
-        ]
-      ],
-      "stage_days": 14,
-      "prov": false,
-      "t12": 157,
-      "marks": [
-        "周MACD死叉"
-      ],
-      "stage_v1": "1",
-      "sub_v1": "2B",
-      "t34": null
-    },
-    {
-      "ticker": "9104.JP",
-      "name": "Mitsui O.S.K. Lines",
-      "sub_industry": "Marine Shipping",
-      "sector": "Industrials",
-      "close": 43.387,
-      "hotness": -0.179,
-      "ret_60": 0.006,
-      "pct_high_250": 0.91,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 4,
-      "sata_w": 4,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 2,
-      "sub_hist": [
-        [
-          2,
-          "2A→2C"
-        ],
-        [
-          3,
-          "2C→2A"
-        ],
-        [
-          55,
-          "2A→2C"
-        ]
-      ],
-      "stage_days": 204,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "顶背离",
-        "周MACD死叉"
-      ],
-      "stage_v1": "2",
-      "sub_v1": "3A",
-      "t34": null
-    },
-    {
       "ticker": "AXP.US",
       "name": "American Express",
       "sub_industry": "Credit Svc",
       "sector": "Financials",
       "close": 313.06,
-      "hotness": -0.184,
+      "hotness": -0.169,
       "ret_60": -0.024,
       "pct_high_250": 0.823,
       "ma_aligned": 0,
@@ -11108,7 +10914,7 @@
       "sub_industry": "Farm & Heavy Constr Mach",
       "sector": "Industrials",
       "close": 596.11,
-      "hotness": -0.186,
+      "hotness": -0.174,
       "ret_60": -0.267,
       "pct_high_250": 0.562,
       "ma_aligned": 0,
@@ -11170,7 +10976,7 @@
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
       "close": 154.29,
-      "hotness": -0.188,
+      "hotness": -0.174,
       "ret_60": -0.155,
       "pct_high_250": 0.513,
       "ma_aligned": 0,
@@ -11227,12 +11033,74 @@
       ]
     },
     {
+      "ticker": "LRCX.US",
+      "name": "Lam Research",
+      "sub_industry": "Semiconductor Equip & Mat",
+      "sector": "Info Tech",
+      "close": 210.94,
+      "hotness": -0.191,
+      "ret_60": -0.33,
+      "pct_high_250": 0.488,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 15,
+      "sub_hist": [
+        [
+          15,
+          "3-→4"
+        ],
+        [
+          30,
+          "2C→3-"
+        ],
+        [
+          33,
+          "2A→2C"
+        ]
+      ],
+      "stage_days": 15,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": 15,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        30.0,
+        23.8,
+        22.1,
+        27.7
+      ],
+      "profit_yoy4": [
+        32.4,
+        37.2,
+        33.8,
+        40.5
+      ],
+      "roe4": [
+        19.8,
+        17.6,
+        15.7,
+        15.6
+      ]
+    },
+    {
       "ticker": "SMCI.US",
       "name": "Super Micro Computer",
       "sub_industry": "Computer Hardware",
       "sector": "Info Tech",
       "close": 25.93,
-      "hotness": -0.199,
+      "hotness": -0.194,
       "ret_60": -0.334,
       "pct_high_250": 0.517,
       "ma_aligned": 0,
@@ -11294,7 +11162,7 @@
       "sub_industry": "Capital Markets",
       "sector": "Financials",
       "close": 77.15,
-      "hotness": -0.2,
+      "hotness": -0.194,
       "ret_60": -0.144,
       "pct_high_250": 0.788,
       "ma_aligned": 0,
@@ -11327,74 +11195,12 @@
       "t34": null
     },
     {
-      "ticker": "LRCX.US",
-      "name": "Lam Research",
-      "sub_industry": "Semiconductor Equip & Mat",
-      "sector": "Info Tech",
-      "close": 210.94,
-      "hotness": -0.206,
-      "ret_60": -0.33,
-      "pct_high_250": 0.488,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 15,
-      "sub_hist": [
-        [
-          15,
-          "3-→4"
-        ],
-        [
-          30,
-          "2C→3-"
-        ],
-        [
-          33,
-          "2A→2C"
-        ]
-      ],
-      "stage_days": 15,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 15,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        30.0,
-        23.8,
-        22.1,
-        27.7
-      ],
-      "profit_yoy4": [
-        32.4,
-        37.2,
-        33.8,
-        40.5
-      ],
-      "roe4": [
-        19.8,
-        17.6,
-        15.7,
-        15.6
-      ]
-    },
-    {
       "ticker": "BHP.US",
       "name": "BHP Group Ltd Sponso…",
       "sub_industry": "Other Indl Metals & Mining",
       "sector": "Mat",
       "close": 75.82,
-      "hotness": -0.209,
+      "hotness": -0.203,
       "ret_60": -0.178,
       "pct_high_250": 0.785,
       "ma_aligned": 0,
@@ -11427,104 +11233,12 @@
       "t34": null
     },
     {
-      "ticker": "AXON.US",
-      "name": "Axon Enterpri",
-      "sub_industry": "Aero & Def",
-      "sector": "Industrials",
-      "close": 360.56,
-      "hotness": -0.22,
-      "ret_60": -0.264,
-      "pct_high_250": 0.558,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 57,
-      "sub_hist": [
-        [
-          57,
-          "2C→4"
-        ],
-        [
-          58,
-          "2B→2C"
-        ],
-        [
-          60,
-          "2C→2B"
-        ]
-      ],
-      "stage_days": 57,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": 87,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        35.3,
-        33.7,
-        38.5,
-        30.6
-      ],
-      "profit_yoy4": [
-        -18.5,
-        92.4,
-        -98.0,
-        -103.3
-      ],
-      "roe4": [
-        0.8,
-        5.0,
-        0.1,
-        -0.1
-      ]
-    },
-    {
-      "ticker": "6503.JP",
-      "name": "Mitsubishi Electric",
-      "sub_industry": "Electrical Equip & Parts",
-      "sector": "Industrials",
-      "close": 31.688,
-      "hotness": -0.22,
-      "ret_60": -0.028,
-      "pct_high_250": 0.782,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 3,
-      "sata_w": 2,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 48,
-      "sub_hist": [
-        [
-          48,
-          "2C→4"
-        ]
-      ],
-      "stage_days": 48,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": null
-    },
-    {
       "ticker": "NOW.US",
       "name": "ServiceNow",
       "sub_industry": "Software - Appl",
       "sector": "Info Tech",
       "close": 87.75,
-      "hotness": -0.226,
+      "hotness": -0.209,
       "ret_60": -0.331,
       "pct_high_250": 0.506,
       "ma_aligned": 0,
@@ -11581,40 +11295,102 @@
       ]
     },
     {
-      "ticker": "9107.JP",
-      "name": "Kawasaki Kisen",
-      "sub_industry": "Marine Shipping",
+      "ticker": "AXON.US",
+      "name": "Axon Enterpri",
+      "sub_industry": "Aero & Def",
       "sector": "Industrials",
-      "close": 20.394,
-      "hotness": -0.231,
-      "ret_60": -0.002,
-      "pct_high_250": 0.932,
+      "close": 360.56,
+      "hotness": -0.212,
+      "ret_60": -0.264,
+      "pct_high_250": 0.558,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 5,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 57,
+      "sub_hist": [
+        [
+          57,
+          "2C→4"
+        ],
+        [
+          58,
+          "2B→2C"
+        ],
+        [
+          60,
+          "2C→2B"
+        ]
+      ],
+      "stage_days": 57,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": 87,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        35.3,
+        33.7,
+        38.5,
+        30.6
+      ],
+      "profit_yoy4": [
+        -18.5,
+        92.4,
+        -98.0,
+        -103.3
+      ],
+      "roe4": [
+        0.8,
+        5.0,
+        0.1,
+        -0.1
+      ]
+    },
+    {
+      "ticker": "9101.JP",
+      "name": "Nippon Yusen Kaisha",
+      "sub_industry": "Marine Shipping",
+      "sector": "Industrials",
+      "close": 42.966,
+      "hotness": -0.223,
+      "ret_60": -0.028,
+      "pct_high_250": 0.916,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 4,
       "sata_w": 5,
       "stage": "2",
       "sub": "2C",
-      "sub_days": 191,
+      "sub_days": 70,
       "sub_hist": [
         [
-          191,
+          70,
           "2A→2C"
         ],
         [
-          199,
+          71,
           "2C→2A"
         ],
         [
-          210,
+          76,
           "2A→2C"
         ]
       ],
-      "stage_days": 268,
+      "stage_days": 206,
       "prov": false,
       "t12": null,
       "marks": [
-        "顶背离",
+        "减速",
         "周MACD死叉"
       ],
       "stage_v1": "2",
@@ -11627,7 +11403,7 @@
       "sub_industry": "Software - Appl",
       "sector": "Info Tech",
       "close": 182.88,
-      "hotness": -0.235,
+      "hotness": -0.225,
       "ret_60": -0.25,
       "pct_high_250": 0.692,
       "ma_aligned": 0,
@@ -11686,43 +11462,42 @@
       ]
     },
     {
-      "ticker": "7741.JP",
-      "name": "HOYA",
-      "sub_industry": "Medical Instr & Supplies",
-      "sector": "Health Care",
-      "close": 160.555,
-      "hotness": -0.251,
-      "ret_60": 0.065,
-      "pct_high_250": 0.866,
+      "ticker": "6861.JP",
+      "name": "Keyence",
+      "sub_industry": "Sci & Tech Instr",
+      "sector": "Info Tech",
+      "close": 95.577,
+      "hotness": -0.23,
+      "ret_60": -0.008,
+      "pct_high_250": 0.882,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 4,
-      "sata_w": 5,
-      "stage": "4",
-      "sub": "4+",
-      "sub_days": 5,
+      "sata_d": 3,
+      "sata_w": 3,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 15,
       "sub_hist": [
         [
-          5,
-          "4→4+"
+          15,
+          "3-→2C"
         ],
         [
-          23,
-          "4+→4"
+          21,
+          "2C→3-"
         ],
         [
-          26,
-          "4→4+"
+          22,
+          "2B→2C"
         ]
       ],
-      "stage_days": 27,
+      "stage_days": 15,
       "prov": false,
-      "t12": null,
+      "t12": 158,
       "marks": [
-        "站稳短均",
-        "底背离"
+        "周MACD死叉"
       ],
-      "stage_v1": "4",
+      "stage_v1": "1",
       "sub_v1": "1",
       "t34": null
     },
@@ -11732,7 +11507,7 @@
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 585.63,
-      "hotness": -0.252,
+      "hotness": -0.242,
       "ret_60": 0.141,
       "pct_high_250": 0.773,
       "ma_aligned": 0,
@@ -11794,7 +11569,7 @@
       "sub_industry": "Farm Products",
       "sector": "Consumer Staples",
       "close": 67.23,
-      "hotness": -0.252,
+      "hotness": -0.242,
       "ret_60": -0.217,
       "pct_high_250": 0.769,
       "ma_aligned": 0,
@@ -11851,36 +11626,69 @@
       ]
     },
     {
-      "ticker": "8031.JP",
-      "name": "Mitsui &",
-      "sub_industry": "Conglomerates",
+      "ticker": "9104.JP",
+      "name": "Mitsui O.S.K. Lines",
+      "sub_industry": "Marine Shipping",
       "sector": "Industrials",
-      "close": 29.805,
-      "hotness": -0.257,
-      "ret_60": -0.05,
-      "pct_high_250": 0.737,
+      "close": 42.811,
+      "hotness": -0.249,
+      "ret_60": -0.027,
+      "pct_high_250": 0.899,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 2,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 12,
+      "sata_d": 4,
+      "sata_w": 4,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 3,
       "sub_hist": [
         [
-          12,
-          "4+→4"
+          3,
+          "2A→2C"
         ],
         [
-          14,
-          "4→4+"
+          4,
+          "2C→2A"
         ],
         [
-          19,
-          "4+→4"
+          56,
+          "2A→2C"
         ]
       ],
-      "stage_days": 23,
+      "stage_days": 205,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "顶背离",
+        "周MACD死叉"
+      ],
+      "stage_v1": "3",
+      "sub_v1": "3A",
+      "t34": null
+    },
+    {
+      "ticker": "6503.JP",
+      "name": "Mitsubishi Electric",
+      "sub_industry": "Electrical Equip & Parts",
+      "sector": "Industrials",
+      "close": 31.087,
+      "hotness": -0.249,
+      "ret_60": -0.051,
+      "pct_high_250": 0.768,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 3,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 49,
+      "sub_hist": [
+        [
+          49,
+          "2C→4"
+        ]
+      ],
+      "stage_days": 49,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -11889,50 +11697,12 @@
       "t34": null
     },
     {
-      "ticker": "4568.JP",
-      "name": "Daiichi Sankyo Compa…",
-      "sub_industry": "Drug Mfr - General",
-      "sector": "Health Care",
-      "close": 17.899,
-      "hotness": -0.257,
-      "ret_60": 0.017,
-      "pct_high_250": 0.769,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 8,
-      "sata_w": 8,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 16,
-      "sub_hist": [
-        [
-          16,
-          "1+→2C"
-        ],
-        [
-          19,
-          "2A→1+"
-        ],
-        [
-          23,
-          "3-→2A"
-        ]
-      ],
-      "stage_days": 16,
-      "prov": false,
-      "t12": 16,
-      "marks": [],
-      "stage_v1": "2",
-      "sub_v1": "2A",
-      "t34": null
-    },
-    {
       "ticker": "AMAT.US",
       "name": "Applied Mat",
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
       "close": 344.08,
-      "hotness": -0.288,
+      "hotness": -0.273,
       "ret_60": -0.265,
       "pct_high_250": 0.477,
       "ma_aligned": 0,
@@ -11989,104 +11759,83 @@
       ]
     },
     {
-      "ticker": "APO.US",
-      "name": "Apollo",
-      "sub_industry": "Asset Management",
-      "sector": "Financials",
-      "close": 124.28,
-      "hotness": -0.297,
-      "ret_60": -0.047,
-      "pct_high_250": 0.828,
+      "ticker": "7741.JP",
+      "name": "HOYA",
+      "sub_industry": "Medical Instr & Supplies",
+      "sector": "Health Care",
+      "close": 158.353,
+      "hotness": -0.279,
+      "ret_60": 0.05,
+      "pct_high_250": 0.855,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 5,
-      "sata_w": 6,
-      "stage": "3",
-      "sub": "3",
-      "sub_days": 5,
+      "sata_d": 4,
+      "sata_w": 5,
+      "stage": "4",
+      "sub": "4+",
+      "sub_days": 6,
       "sub_hist": [
         [
-          5,
-          "4→3"
+          6,
+          "4→4+"
         ],
         [
-          48,
-          "2C→4"
+          24,
+          "4+→4"
         ],
         [
-          56,
-          "2A→2C"
+          27,
+          "4→4+"
         ]
       ],
-      "stage_days": 5,
+      "stage_days": 28,
       "prov": false,
       "t12": null,
-      "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "3A",
+      "marks": [
+        "站稳短均",
+        "底背离"
+      ],
+      "stage_v1": "4",
+      "sub_v1": "1",
       "t34": null
     },
     {
-      "ticker": "BA.US",
-      "name": "Boeing",
-      "sub_industry": "Aero & Def",
-      "sector": "Industrials",
-      "close": 173.57,
-      "hotness": -0.298,
-      "ret_60": -0.159,
-      "pct_high_250": 0.688,
-      "ma_aligned": 0,
+      "ticker": "4568.JP",
+      "name": "Daiichi Sankyo Compa…",
+      "sub_industry": "Drug Mfr - General",
+      "sector": "Health Care",
+      "close": 18.256,
+      "hotness": -0.28,
+      "ret_60": 0.049,
+      "pct_high_250": 0.785,
+      "ma_aligned": 1,
       "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 69,
+      "sata_d": 8,
+      "sata_w": 9,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 17,
       "sub_hist": [
         [
-          69,
-          "2A→4"
+          17,
+          "1+→2C"
         ],
         [
-          74,
-          "2C→2A"
+          20,
+          "2A→1+"
         ],
         [
-          108,
-          "3→2C"
+          24,
+          "3-→2A"
         ]
       ],
-      "stage_days": 69,
+      "stage_days": 17,
       "prov": false,
-      "t12": null,
+      "t12": 17,
       "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": 181,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        8.0,
-        14.0,
-        57.1,
-        30.4
-      ],
-      "profit_yoy4": [
-        27.3,
-        89.2,
-        312.7,
-        13.5
-      ],
-      "roe4": [
-        -7.3,
-        -0.1,
-        -588.0,
-        92.5
-      ]
+      "stage_v1": "2",
+      "sub_v1": "1C",
+      "t34": null
     },
     {
       "ticker": "INTC.US",
@@ -12094,7 +11843,7 @@
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 63.06,
-      "hotness": -0.299,
+      "hotness": -0.285,
       "ret_60": -0.406,
       "pct_high_250": 0.447,
       "ma_aligned": 0,
@@ -12156,7 +11905,7 @@
       "sub_industry": "Oil & Gas Midstream",
       "sector": "Energy",
       "close": 77.02,
-      "hotness": -0.299,
+      "hotness": -0.288,
       "ret_60": -0.064,
       "pct_high_250": 0.817,
       "ma_aligned": 0,
@@ -12217,12 +11966,153 @@
       ]
     },
     {
+      "ticker": "APO.US",
+      "name": "Apollo",
+      "sub_industry": "Asset Management",
+      "sector": "Financials",
+      "close": 124.28,
+      "hotness": -0.292,
+      "ret_60": -0.047,
+      "pct_high_250": 0.828,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 5,
+      "sata_w": 6,
+      "stage": "3",
+      "sub": "3",
+      "sub_days": 5,
+      "sub_hist": [
+        [
+          5,
+          "4→3"
+        ],
+        [
+          48,
+          "2C→4"
+        ],
+        [
+          56,
+          "2A→2C"
+        ]
+      ],
+      "stage_days": 5,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "3A",
+      "t34": null
+    },
+    {
+      "ticker": "BA.US",
+      "name": "Boeing",
+      "sub_industry": "Aero & Def",
+      "sector": "Industrials",
+      "close": 173.57,
+      "hotness": -0.296,
+      "ret_60": -0.159,
+      "pct_high_250": 0.688,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 69,
+      "sub_hist": [
+        [
+          69,
+          "2A→4"
+        ],
+        [
+          74,
+          "2C→2A"
+        ],
+        [
+          108,
+          "3→2C"
+        ]
+      ],
+      "stage_days": 69,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": 181,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        8.0,
+        14.0,
+        57.1,
+        30.4
+      ],
+      "profit_yoy4": [
+        27.3,
+        89.2,
+        312.7,
+        13.5
+      ],
+      "roe4": [
+        -7.3,
+        -0.1,
+        -588.0,
+        92.5
+      ]
+    },
+    {
+      "ticker": "9107.JP",
+      "name": "Kawasaki Kisen",
+      "sub_industry": "Marine Shipping",
+      "sector": "Industrials",
+      "close": 20.239,
+      "hotness": -0.302,
+      "ret_60": -0.029,
+      "pct_high_250": 0.926,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 4,
+      "sata_w": 6,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 192,
+      "sub_hist": [
+        [
+          192,
+          "2A→2C"
+        ],
+        [
+          200,
+          "2C→2A"
+        ],
+        [
+          211,
+          "2A→2C"
+        ]
+      ],
+      "stage_days": 269,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "顶背离",
+        "周MACD死叉"
+      ],
+      "stage_v1": "2",
+      "sub_v1": "2B",
+      "t34": null
+    },
+    {
       "ticker": "HUBB.US",
       "name": "Hubbell",
       "sub_industry": "Electrical Equip & Parts",
       "sector": "Industrials",
       "close": 454.92,
-      "hotness": -0.311,
+      "hotness": -0.31,
       "ret_60": 0.003,
       "pct_high_250": 0.823,
       "ma_aligned": 0,
@@ -12279,42 +12169,42 @@
       ]
     },
     {
-      "ticker": "FCX.US",
-      "name": "Freeport-McMoRan",
-      "sub_industry": "Copper",
-      "sector": "Mat",
-      "close": 53.82,
-      "hotness": -0.322,
-      "ret_60": -0.292,
-      "pct_high_250": 0.675,
+      "ticker": "MSTR.US",
+      "name": "Strategy",
+      "sub_industry": "Software - Appl",
+      "sector": "Info Tech",
+      "close": 70.96,
+      "hotness": -0.315,
+      "ret_60": -0.465,
+      "pct_high_250": 0.362,
       "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
+      "days_below_ma10": 1,
+      "sata_d": 1,
       "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 12,
+      "sub_days": 24,
       "sub_hist": [
         [
-          12,
-          "3-→4"
+          24,
+          "3→4"
         ],
         [
-          20,
-          "2C→3-"
+          38,
+          "2A→3"
         ],
         [
-          222,
-          "2A→2C"
+          51,
+          "1+→2A"
         ]
       ],
-      "stage_days": 12,
+      "stage_days": 24,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 12,
+      "sub_v1": "4B",
+      "t34": 24,
       "fund_periods": [
         "202606",
         "202603",
@@ -12322,22 +12212,22 @@
         "202509"
       ],
       "sales_yoy4": [
-        -7.3,
-        8.8,
-        -1.5,
-        2.7
+        6.9,
+        11.9,
+        1.9,
+        10.9
       ],
       "profit_yoy4": [
-        27.5,
-        150.3,
-        48.2,
-        28.1
+        -182.0,
+        -197.4,
+        -1754.0,
+        918.7
       ],
       "roe4": [
-        5.0,
-        4.6,
-        2.2,
-        3.7
+        -18.1,
+        -25.9,
+        -22.8,
+        5.1
       ]
     },
     {
@@ -12346,7 +12236,7 @@
       "sub_industry": "Utilities - Independent Po…",
       "sector": "Utilities",
       "close": 133.72,
-      "hotness": -0.332,
+      "hotness": -0.322,
       "ret_60": -0.114,
       "pct_high_250": 0.745,
       "ma_aligned": 0,
@@ -12408,7 +12298,7 @@
       "sub_industry": "Gold",
       "sector": "Mat",
       "close": 259.16,
-      "hotness": -0.332,
+      "hotness": -0.323,
       "ret_60": -0.011,
       "pct_high_250": 0.857,
       "ma_aligned": 0,
@@ -12468,42 +12358,42 @@
       ]
     },
     {
-      "ticker": "MSTR.US",
-      "name": "Strategy",
-      "sub_industry": "Software - Appl",
-      "sector": "Info Tech",
-      "close": 70.96,
-      "hotness": -0.335,
-      "ret_60": -0.465,
-      "pct_high_250": 0.362,
+      "ticker": "FCX.US",
+      "name": "Freeport-McMoRan",
+      "sub_industry": "Copper",
+      "sector": "Mat",
+      "close": 53.82,
+      "hotness": -0.325,
+      "ret_60": -0.292,
+      "pct_high_250": 0.675,
       "ma_aligned": 0,
-      "days_below_ma10": 1,
-      "sata_d": 1,
+      "days_below_ma10": 0,
+      "sata_d": 0,
       "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 24,
+      "sub_days": 12,
       "sub_hist": [
         [
-          24,
-          "3→4"
+          12,
+          "3-→4"
         ],
         [
-          38,
-          "2A→3"
+          20,
+          "2C→3-"
         ],
         [
-          51,
-          "1+→2A"
+          222,
+          "2A→2C"
         ]
       ],
-      "stage_days": 24,
+      "stage_days": 12,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": 24,
+      "sub_v1": "4A",
+      "t34": 12,
       "fund_periods": [
         "202606",
         "202603",
@@ -12511,22 +12401,22 @@
         "202509"
       ],
       "sales_yoy4": [
-        6.9,
-        11.9,
-        1.9,
-        10.9
+        -7.3,
+        8.8,
+        -1.5,
+        2.7
       ],
       "profit_yoy4": [
-        -182.0,
-        -197.4,
-        -1754.0,
-        918.7
+        27.5,
+        150.3,
+        48.2,
+        28.1
       ],
       "roe4": [
-        -18.1,
-        -25.9,
-        -22.8,
-        5.1
+        5.0,
+        4.6,
+        2.2,
+        3.7
       ]
     },
     {
@@ -12535,7 +12425,7 @@
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 3.49,
-      "hotness": -0.342,
+      "hotness": -0.33,
       "ret_60": 0.086,
       "pct_high_250": 0.704,
       "ma_aligned": 0,
@@ -12592,50 +12482,12 @@
       ]
     },
     {
-      "ticker": "GLNCY.US",
-      "name": "Glencore",
-      "sub_industry": "Other Indl Metals & Mining",
-      "sector": "Mat",
-      "close": 12.65,
-      "hotness": -0.344,
-      "ret_60": -0.251,
-      "pct_high_250": 0.744,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 10,
-      "sub_hist": [
-        [
-          10,
-          "1→4"
-        ],
-        [
-          18,
-          "2C→1"
-        ],
-        [
-          297,
-          "2B→2C"
-        ]
-      ],
-      "stage_days": 10,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": null
-    },
-    {
       "ticker": "BNTX.US",
       "name": "BioNTech",
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 97.03,
-      "hotness": -0.345,
+      "hotness": -0.336,
       "ret_60": -0.011,
       "pct_high_250": 0.813,
       "ma_aligned": 0,
@@ -12692,45 +12544,42 @@
       ]
     },
     {
-      "ticker": "4519.JP",
-      "name": "Chugai Pharmaceutica…",
-      "sub_industry": "Drug Mfr - General",
-      "sector": "Health Care",
-      "close": 46.215,
-      "hotness": -0.353,
-      "ret_60": 0.088,
-      "pct_high_250": 0.718,
+      "ticker": "8031.JP",
+      "name": "Mitsui &",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 29.604,
+      "hotness": -0.344,
+      "ret_60": -0.079,
+      "pct_high_250": 0.733,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 4,
-      "sata_w": 6,
+      "sata_d": 0,
+      "sata_w": 2,
       "stage": "4",
-      "sub": "4+",
-      "sub_days": 1,
+      "sub": "4",
+      "sub_days": 13,
       "sub_hist": [
         [
-          1,
-          "4→4+"
-        ],
-        [
-          4,
+          13,
           "4+→4"
         ],
         [
-          7,
+          15,
           "4→4+"
+        ],
+        [
+          20,
+          "4+→4"
         ]
       ],
-      "stage_days": 104,
+      "stage_days": 24,
       "prov": false,
       "t12": null,
-      "marks": [
-        "站稳短均",
-        "日线纠缠"
-      ],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "t34": 277
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": null
     },
     {
       "ticker": "AEM.US",
@@ -12738,7 +12587,7 @@
       "sub_industry": "Gold",
       "sector": "Mat",
       "close": 178.79,
-      "hotness": -0.371,
+      "hotness": -0.36,
       "ret_60": -0.115,
       "pct_high_250": 0.714,
       "ma_aligned": 0,
@@ -12795,42 +12644,45 @@
       ]
     },
     {
-      "ticker": "8002.JP",
-      "name": "Marubeni",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 30.072,
-      "hotness": -0.386,
-      "ret_60": -0.037,
-      "pct_high_250": 0.786,
+      "ticker": "4519.JP",
+      "name": "Chugai Pharmaceutica…",
+      "sub_industry": "Drug Mfr - General",
+      "sector": "Health Care",
+      "close": 46.262,
+      "hotness": -0.367,
+      "ret_60": 0.084,
+      "pct_high_250": 0.719,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 2,
+      "sata_d": 4,
+      "sata_w": 6,
       "stage": "4",
-      "sub": "4",
-      "sub_days": 12,
+      "sub": "4+",
+      "sub_days": 2,
       "sub_hist": [
         [
-          12,
-          "1+→4"
+          2,
+          "4→4+"
         ],
         [
-          16,
-          "4→1+"
+          5,
+          "4+→4"
         ],
         [
-          65,
-          "2C→4"
+          8,
+          "4→4+"
         ]
       ],
-      "stage_days": 12,
+      "stage_days": 105,
       "prov": false,
       "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": null
+      "marks": [
+        "站稳短均",
+        "日线纠缠"
+      ],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": 278
     },
     {
       "ticker": "WPM.US",
@@ -12838,7 +12690,7 @@
       "sub_industry": "Gold",
       "sector": "Mat",
       "close": 136.73,
-      "hotness": -0.396,
+      "hotness": -0.39,
       "ret_60": -0.126,
       "pct_high_250": 0.83,
       "ma_aligned": 0,
@@ -12895,12 +12747,153 @@
       ]
     },
     {
+      "ticker": "GLNCY.US",
+      "name": "Glencore",
+      "sub_industry": "Other Indl Metals & Mining",
+      "sector": "Mat",
+      "close": 12.61,
+      "hotness": -0.395,
+      "ret_60": -0.258,
+      "pct_high_250": 0.742,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 11,
+      "sub_hist": [
+        [
+          11,
+          "1→4"
+        ],
+        [
+          19,
+          "2C→1"
+        ],
+        [
+          298,
+          "2B→2C"
+        ]
+      ],
+      "stage_days": 11,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": null
+    },
+    {
+      "ticker": "KKR.US",
+      "name": "KKR",
+      "sub_industry": "Asset Management",
+      "sector": "Financials",
+      "close": 96.76,
+      "hotness": -0.409,
+      "ret_60": -0.068,
+      "pct_high_250": 0.683,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 3,
+      "stage": "4",
+      "sub": "4+",
+      "sub_days": 4,
+      "sub_hist": [
+        [
+          4,
+          "4→4+"
+        ],
+        [
+          51,
+          "2C→4"
+        ],
+        [
+          69,
+          "2A→2C"
+        ]
+      ],
+      "stage_days": 51,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "站稳短均",
+        "日线纠缠"
+      ],
+      "stage_v1": "1",
+      "sub_v1": "1A",
+      "t34": null
+    },
+    {
+      "ticker": "NVT.US",
+      "name": "nVent Electric",
+      "sub_industry": "Electrical Equip & Parts",
+      "sector": "Industrials",
+      "close": 118.15,
+      "hotness": -0.413,
+      "ret_60": -0.254,
+      "pct_high_250": 0.643,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 19,
+      "sub_hist": [
+        [
+          19,
+          "3-→4"
+        ],
+        [
+          30,
+          "2C→3-"
+        ],
+        [
+          89,
+          "2B→2C"
+        ]
+      ],
+      "stage_days": 19,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": 19,
+      "fund_periods": [
+        "202606",
+        "202603",
+        "202512",
+        "202509"
+      ],
+      "sales_yoy4": [
+        52.8,
+        53.5,
+        41.8,
+        34.8
+      ],
+      "profit_yoy4": [
+        97.2,
+        -60.5,
+        1010.3,
+        15.4
+      ],
+      "roe4": [
+        5.5,
+        3.8,
+        null,
+        3.4
+      ]
+    },
+    {
       "ticker": "TECK.US",
       "name": "Teck Resources Limit…",
       "sub_industry": "Copper",
       "sector": "Mat",
       "close": 57.34,
-      "hotness": -0.401,
+      "hotness": -0.415,
       "ret_60": -0.184,
       "pct_high_250": 0.798,
       "ma_aligned": 0,
@@ -12957,191 +12950,12 @@
       ]
     },
     {
-      "ticker": "8053.JP",
-      "name": "Sumitomo",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 10.486,
-      "hotness": -0.41,
-      "ret_60": -0.045,
-      "pct_high_250": 0.887,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 4,
-      "sata_w": 4,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 9,
-      "sub_hist": [
-        [
-          9,
-          "3-→2C"
-        ],
-        [
-          12,
-          "2C→3-"
-        ],
-        [
-          17,
-          "2B→2C"
-        ]
-      ],
-      "stage_days": 9,
-      "prov": false,
-      "t12": null,
-      "marks": [
-        "减速",
-        "周MACD死叉"
-      ],
-      "stage_v1": "1",
-      "sub_v1": "2B",
-      "t34": null
-    },
-    {
-      "ticker": "7011.JP",
-      "name": "Mitsubishi Heavy Ind…",
-      "sub_industry": "Specialty Indl Mach",
-      "sector": "Industrials",
-      "close": 19.325,
-      "hotness": -0.418,
-      "ret_60": -0.162,
-      "pct_high_250": 0.602,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 28,
-      "sub_hist": [
-        [
-          28,
-          "4+→4"
-        ],
-        [
-          33,
-          "4→4+"
-        ],
-        [
-          37,
-          "4+→4"
-        ]
-      ],
-      "stage_days": 67,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": null
-    },
-    {
-      "ticker": "8015.JP",
-      "name": "Toyota Tsusho",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 40.527,
-      "hotness": -0.424,
-      "ret_60": -0.128,
-      "pct_high_250": 0.853,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 2,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 6,
-      "sub_hist": [
-        [
-          6,
-          "2C→4"
-        ],
-        [
-          13,
-          "3-→2C"
-        ],
-        [
-          14,
-          "3→3-"
-        ]
-      ],
-      "stage_days": 6,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "3B",
-      "t34": null
-    },
-    {
-      "ticker": "VRT.US",
-      "name": "Vertiv",
-      "sub_industry": "Electrical Equip & Parts",
-      "sector": "Industrials",
-      "close": 205.54,
-      "hotness": -0.425,
-      "ret_60": -0.218,
-      "pct_high_250": 0.547,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 43,
-      "sub_hist": [
-        [
-          43,
-          "2C→4"
-        ],
-        [
-          50,
-          "3-→2C"
-        ],
-        [
-          61,
-          "2C→3-"
-        ]
-      ],
-      "stage_days": 43,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": 418,
-      "fund_periods": [
-        "202606",
-        "202603",
-        "202512",
-        "202509"
-      ],
-      "sales_yoy4": [
-        24.1,
-        30.1,
-        22.7,
-        29.0
-      ],
-      "profit_yoy4": [
-        53.5,
-        137.1,
-        203.1,
-        125.7
-      ],
-      "roe4": [
-        11.1,
-        9.5,
-        12.0,
-        12.0
-      ]
-    },
-    {
       "ticker": "WDAY.US",
       "name": "Workday, Inc. Class …",
       "sub_industry": "Software - Appl",
       "sector": "Info Tech",
       "close": 170.55,
-      "hotness": -0.426,
+      "hotness": -0.42,
       "ret_60": -0.083,
       "pct_high_250": 0.76,
       "ma_aligned": 0,
@@ -13202,42 +13016,42 @@
       ]
     },
     {
-      "ticker": "NVT.US",
-      "name": "nVent Electric",
+      "ticker": "VRT.US",
+      "name": "Vertiv",
       "sub_industry": "Electrical Equip & Parts",
       "sector": "Industrials",
-      "close": 118.15,
-      "hotness": -0.427,
-      "ret_60": -0.254,
-      "pct_high_250": 0.643,
+      "close": 205.54,
+      "hotness": -0.422,
+      "ret_60": -0.218,
+      "pct_high_250": 0.547,
       "ma_aligned": 0,
       "days_below_ma10": 0,
       "sata_d": 0,
       "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 19,
+      "sub_days": 43,
       "sub_hist": [
         [
-          19,
-          "3-→4"
+          43,
+          "2C→4"
         ],
         [
-          30,
+          50,
+          "3-→2C"
+        ],
+        [
+          61,
           "2C→3-"
-        ],
-        [
-          89,
-          "2B→2C"
         ]
       ],
-      "stage_days": 19,
+      "stage_days": 43,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 19,
+      "sub_v1": "4B",
+      "t34": 418,
       "fund_periods": [
         "202606",
         "202603",
@@ -13245,63 +13059,60 @@
         "202509"
       ],
       "sales_yoy4": [
-        52.8,
-        53.5,
-        41.8,
-        34.8
+        24.1,
+        30.1,
+        22.7,
+        29.0
       ],
       "profit_yoy4": [
-        97.2,
-        -60.5,
-        1010.3,
-        15.4
+        53.5,
+        137.1,
+        203.1,
+        125.7
       ],
       "roe4": [
-        5.5,
-        3.8,
-        null,
-        3.4
+        11.1,
+        9.5,
+        12.0,
+        12.0
       ]
     },
     {
-      "ticker": "KKR.US",
-      "name": "KKR",
-      "sub_industry": "Asset Management",
-      "sector": "Financials",
-      "close": 96.76,
-      "hotness": -0.439,
-      "ret_60": -0.068,
-      "pct_high_250": 0.683,
+      "ticker": "8002.JP",
+      "name": "Marubeni",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 29.672,
+      "hotness": -0.436,
+      "ret_60": -0.069,
+      "pct_high_250": 0.776,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 2,
-      "sata_w": 3,
+      "sata_d": 1,
+      "sata_w": 1,
       "stage": "4",
-      "sub": "4+",
-      "sub_days": 4,
+      "sub": "4",
+      "sub_days": 13,
       "sub_hist": [
         [
-          4,
-          "4→4+"
+          13,
+          "1+→4"
         ],
         [
-          51,
+          17,
+          "4→1+"
+        ],
+        [
+          66,
           "2C→4"
-        ],
-        [
-          69,
-          "2A→2C"
         ]
       ],
-      "stage_days": 51,
+      "stage_days": 13,
       "prov": false,
       "t12": null,
-      "marks": [
-        "站稳短均",
-        "日线纠缠"
-      ],
-      "stage_v1": "1",
-      "sub_v1": "1A",
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
       "t34": null
     },
     {
@@ -13310,7 +13121,7 @@
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 51.35,
-      "hotness": -0.449,
+      "hotness": -0.442,
       "ret_60": 0.065,
       "pct_high_250": 0.869,
       "ma_aligned": 0,
@@ -13371,12 +13182,50 @@
       ]
     },
     {
+      "ticker": "7011.JP",
+      "name": "Mitsubishi Heavy Ind…",
+      "sub_industry": "Specialty Indl Mach",
+      "sector": "Industrials",
+      "close": 18.848,
+      "hotness": -0.459,
+      "ret_60": -0.197,
+      "pct_high_250": 0.588,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 29,
+      "sub_hist": [
+        [
+          29,
+          "4+→4"
+        ],
+        [
+          34,
+          "4→4+"
+        ],
+        [
+          38,
+          "4+→4"
+        ]
+      ],
+      "stage_days": 68,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": null
+    },
+    {
       "ticker": "CRSP.US",
       "name": "CRISPR Therapeutics",
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 47.27,
-      "hotness": -0.47,
+      "hotness": -0.46,
       "ret_60": -0.116,
       "pct_high_250": 0.764,
       "ma_aligned": 0,
@@ -13433,12 +13282,53 @@
       ]
     },
     {
+      "ticker": "8053.JP",
+      "name": "Sumitomo",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 10.228,
+      "hotness": -0.465,
+      "ret_60": -0.094,
+      "pct_high_250": 0.867,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 3,
+      "sata_w": 2,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 10,
+      "sub_hist": [
+        [
+          10,
+          "3-→2C"
+        ],
+        [
+          13,
+          "2C→3-"
+        ],
+        [
+          18,
+          "2B→2C"
+        ]
+      ],
+      "stage_days": 10,
+      "prov": false,
+      "t12": null,
+      "marks": [
+        "减速",
+        "周MACD死叉"
+      ],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": null
+    },
+    {
       "ticker": "SCCO.US",
       "name": "Southern Copper",
       "sub_industry": "Copper",
       "sector": "Mat",
       "close": 152.32,
-      "hotness": -0.472,
+      "hotness": -0.466,
       "ret_60": -0.259,
       "pct_high_250": 0.706,
       "ma_aligned": 0,
@@ -13495,84 +13385,12 @@
       ]
     },
     {
-      "ticker": "6976.JP",
-      "name": "Taiyo Yuden",
-      "sub_industry": "Electronic Comp",
-      "sector": "Info Tech",
-      "close": 50.181,
-      "hotness": -0.481,
-      "ret_60": -0.084,
-      "pct_high_250": 0.358,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 10,
-      "sub_hist": [
-        [
-          10,
-          "2C→4"
-        ],
-        [
-          296,
-          "2B→2C"
-        ]
-      ],
-      "stage_days": 10,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "t34": null
-    },
-    {
-      "ticker": "6981.JP",
-      "name": "Murata",
-      "sub_industry": "Electronic Comp",
-      "sector": "Info Tech",
-      "close": 36.748,
-      "hotness": -0.484,
-      "ret_60": -0.142,
-      "pct_high_250": 0.485,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 8,
-      "sub_hist": [
-        [
-          8,
-          "3-→4"
-        ],
-        [
-          9,
-          "3→3-"
-        ],
-        [
-          10,
-          "3-→3"
-        ]
-      ],
-      "stage_days": 8,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "t34": 8
-    },
-    {
       "ticker": "ORCL.US",
       "name": "Oracle",
       "sub_industry": "Software - Infra",
       "sector": "Info Tech",
       "close": 107.69,
-      "hotness": -0.49,
+      "hotness": -0.476,
       "ret_60": -0.331,
       "pct_high_250": 0.437,
       "ma_aligned": 0,
@@ -13629,74 +13447,70 @@
       ]
     },
     {
-      "ticker": "4063.JP",
-      "name": "Shin-Etsu Chemical",
-      "sub_industry": "Chemicals",
-      "sector": "Mat",
-      "close": 38.451,
-      "hotness": -0.501,
-      "ret_60": 0.057,
-      "pct_high_250": 0.795,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 3,
-      "sata_w": 5,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 21,
-      "sub_hist": [
-        [
-          21,
-          "3→4"
-        ],
-        [
-          25,
-          "4→3"
-        ],
-        [
-          37,
-          "2C→4"
-        ]
-      ],
-      "stage_days": 21,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 21
-    },
-    {
-      "ticker": "6762.JP",
-      "name": "TDK",
+      "ticker": "6976.JP",
+      "name": "Taiyo Yuden",
       "sub_industry": "Electronic Comp",
       "sector": "Info Tech",
-      "close": 16.354,
-      "hotness": -0.511,
-      "ret_60": -0.08,
-      "pct_high_250": 0.645,
+      "close": 46.584,
+      "hotness": -0.481,
+      "ret_60": -0.148,
+      "pct_high_250": 0.333,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 1,
+      "sata_d": 2,
       "sata_w": 2,
       "stage": "4",
       "sub": "4",
-      "sub_days": 14,
+      "sub_days": 11,
       "sub_hist": [
         [
-          14,
+          11,
           "2C→4"
         ],
         [
-          30,
-          "2A→2C"
-        ],
-        [
-          38,
-          "2C→2A"
+          297,
+          "2B→2C"
         ]
       ],
-      "stage_days": 14,
+      "stage_days": 11,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": null
+    },
+    {
+      "ticker": "8015.JP",
+      "name": "Toyota Tsusho",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 39.1,
+      "hotness": -0.493,
+      "ret_60": -0.172,
+      "pct_high_250": 0.824,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 7,
+      "sub_hist": [
+        [
+          7,
+          "2C→4"
+        ],
+        [
+          14,
+          "3-→2C"
+        ],
+        [
+          15,
+          "3→3-"
+        ]
+      ],
+      "stage_days": 7,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -13705,42 +13519,80 @@
       "t34": null
     },
     {
-      "ticker": "6504.JP",
-      "name": "Fuji Electric",
-      "sub_industry": "Electrical Equip & Parts",
-      "sector": "Industrials",
-      "close": 74.248,
-      "hotness": -0.531,
-      "ret_60": -0.074,
-      "pct_high_250": 0.697,
+      "ticker": "6981.JP",
+      "name": "Murata",
+      "sub_industry": "Electronic Comp",
+      "sector": "Info Tech",
+      "close": 34.867,
+      "hotness": -0.503,
+      "ret_60": -0.182,
+      "pct_high_250": 0.461,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 0,
+      "sata_d": 2,
+      "sata_w": 1,
       "stage": "4",
       "sub": "4",
-      "sub_days": 15,
+      "sub_days": 9,
       "sub_hist": [
         [
-          15,
+          9,
           "3-→4"
         ],
         [
-          24,
+          10,
           "3→3-"
         ],
         [
-          26,
+          11,
           "3-→3"
         ]
       ],
-      "stage_days": 15,
+      "stage_days": 9,
       "prov": false,
       "t12": null,
       "marks": [],
-      "stage_v1": "3",
-      "sub_v1": "3B",
-      "t34": 15
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": 9
+    },
+    {
+      "ticker": "4063.JP",
+      "name": "Shin-Etsu Chemical",
+      "sub_industry": "Chemicals",
+      "sector": "Mat",
+      "close": 37.107,
+      "hotness": -0.52,
+      "ret_60": 0.024,
+      "pct_high_250": 0.769,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 4,
+      "sata_w": 4,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 22,
+      "sub_hist": [
+        [
+          22,
+          "3→4"
+        ],
+        [
+          26,
+          "4→3"
+        ],
+        [
+          38,
+          "2C→4"
+        ]
+      ],
+      "stage_days": 22,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": 22
     },
     {
       "ticker": "BG.US",
@@ -13748,7 +13600,7 @@
       "sub_industry": "Farm Products",
       "sector": "Consumer Staples",
       "close": 92.63,
-      "hotness": -0.533,
+      "hotness": -0.531,
       "ret_60": -0.244,
       "pct_high_250": 0.715,
       "ma_aligned": 0,
@@ -13810,7 +13662,7 @@
       "sub_industry": "Other Indl Metals & Mining",
       "sector": "Mat",
       "close": 80.15,
-      "hotness": -0.548,
+      "hotness": -0.537,
       "ret_60": -0.227,
       "pct_high_250": 0.731,
       "ma_aligned": 0,
@@ -13843,74 +13695,12 @@
       "t34": 518
     },
     {
-      "ticker": "CRDO.US",
-      "name": "Credo Tech",
-      "sub_industry": "Semiconductors",
-      "sector": "Info Tech",
-      "close": 113.55,
-      "hotness": -0.553,
-      "ret_60": -0.324,
-      "pct_high_250": 0.375,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 15,
-      "sub_hist": [
-        [
-          15,
-          "3-→4"
-        ],
-        [
-          20,
-          "2C→3-"
-        ],
-        [
-          55,
-          "3-→2C"
-        ]
-      ],
-      "stage_days": 15,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": 15,
-      "fund_periods": [
-        "202608",
-        "202605",
-        "202601",
-        "202511"
-      ],
-      "sales_yoy4": [
-        114.7,
-        157.0,
-        201.5,
-        272.1
-      ],
-      "profit_yoy4": [
-        104.1,
-        362.2,
-        435.2,
-        2055.9
-      ],
-      "roe4": [
-        5.4,
-        8.6,
-        10.0,
-        8.0
-      ]
-    },
-    {
       "ticker": "HOOD.US",
       "name": "Robinhood",
       "sub_industry": "Capital Markets",
       "sector": "Financials",
       "close": 73.2,
-      "hotness": -0.556,
+      "hotness": -0.55,
       "ret_60": -0.365,
       "pct_high_250": 0.537,
       "ma_aligned": 0,
@@ -13967,12 +13757,50 @@
       ]
     },
     {
+      "ticker": "6762.JP",
+      "name": "TDK",
+      "sub_industry": "Electronic Comp",
+      "sector": "Info Tech",
+      "close": 15.32,
+      "hotness": -0.553,
+      "ret_60": -0.121,
+      "pct_high_250": 0.606,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 1,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 15,
+      "sub_hist": [
+        [
+          15,
+          "2C→4"
+        ],
+        [
+          31,
+          "2A→2C"
+        ],
+        [
+          39,
+          "2C→2A"
+        ]
+      ],
+      "stage_days": 15,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "3B",
+      "t34": null
+    },
+    {
       "ticker": "CF.US",
       "name": "CF Industries",
       "sub_industry": "Agricultural Inputs",
       "sector": "Mat",
       "close": 120.24,
-      "hotness": -0.56,
+      "hotness": -0.556,
       "ret_60": -0.125,
       "pct_high_250": 0.868,
       "ma_aligned": 0,
@@ -14031,66 +13859,104 @@
       ]
     },
     {
-      "ticker": "ADBE.US",
-      "name": "Adobe",
-      "sub_industry": "Software - Appl",
+      "ticker": "CRDO.US",
+      "name": "Credo Tech",
+      "sub_industry": "Semiconductors",
       "sector": "Info Tech",
-      "close": 217.81,
-      "hotness": -0.584,
-      "ret_60": -0.145,
-      "pct_high_250": 0.609,
+      "close": 113.55,
+      "hotness": -0.557,
+      "ret_60": -0.324,
+      "pct_high_250": 0.375,
       "ma_aligned": 0,
-      "days_below_ma10": 4,
+      "days_below_ma10": 0,
       "sata_d": 0,
       "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 14,
+      "sub_days": 15,
       "sub_hist": [
         [
-          14,
-          "2C→4"
-        ],
-        [
-          17,
-          "4→2C"
+          15,
+          "3-→4"
         ],
         [
           20,
-          "1+→4"
+          "2C→3-"
+        ],
+        [
+          55,
+          "3-→2C"
         ]
       ],
-      "stage_days": 14,
+      "stage_days": 15,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": null,
+      "sub_v1": "4A",
+      "t34": 15,
       "fund_periods": [
         "202608",
         "202605",
-        "202602",
+        "202601",
         "202511"
       ],
       "sales_yoy4": [
-        12.9,
-        12.7,
-        12.0,
-        10.5
+        114.7,
+        157.0,
+        201.5,
+        272.1
       ],
       "profit_yoy4": [
-        3.1,
-        1.2,
-        4.3,
-        10.3
+        104.1,
+        362.2,
+        435.2,
+        2055.9
       ],
       "roe4": [
-        15.7,
-        14.9,
-        16.4,
-        15.9
+        5.4,
+        8.6,
+        10.0,
+        8.0
       ]
+    },
+    {
+      "ticker": "6504.JP",
+      "name": "Fuji Electric",
+      "sub_industry": "Electrical Equip & Parts",
+      "sector": "Industrials",
+      "close": 70.969,
+      "hotness": -0.575,
+      "ret_60": -0.102,
+      "pct_high_250": 0.667,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 16,
+      "sub_hist": [
+        [
+          16,
+          "3-→4"
+        ],
+        [
+          25,
+          "3→3-"
+        ],
+        [
+          27,
+          "3-→3"
+        ]
+      ],
+      "stage_days": 16,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "3",
+      "sub_v1": "3B",
+      "t34": 16
     },
     {
       "ticker": "MOS.US",
@@ -14098,7 +13964,7 @@
       "sub_industry": "Agricultural Inputs",
       "sector": "Mat",
       "close": 21.88,
-      "hotness": -0.587,
+      "hotness": -0.576,
       "ret_60": -0.158,
       "pct_high_250": 0.711,
       "ma_aligned": 0,
@@ -14157,80 +14023,66 @@
       ]
     },
     {
-      "ticker": "6146.JP",
-      "name": "DIS",
-      "sub_industry": "Semiconductor Equip & Mat",
+      "ticker": "ADBE.US",
+      "name": "Adobe",
+      "sub_industry": "Software - Appl",
       "sector": "Info Tech",
-      "close": 303.955,
-      "hotness": -0.619,
-      "ret_60": -0.111,
-      "pct_high_250": 0.555,
+      "close": 217.81,
+      "hotness": -0.581,
+      "ret_60": -0.145,
+      "pct_high_250": 0.609,
       "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 1,
+      "days_below_ma10": 4,
+      "sata_d": 0,
+      "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 60,
+      "sub_days": 14,
       "sub_hist": [
         [
-          60,
+          14,
           "2C→4"
         ],
         [
-          288,
-          "1+→2C"
+          17,
+          "4→2C"
         ],
         [
-          295,
-          "4+→1+"
+          20,
+          "1+→4"
         ]
       ],
-      "stage_days": 60,
+      "stage_days": 14,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
       "sub_v1": "4B",
-      "t34": null
-    },
-    {
-      "ticker": "4186.JP",
-      "name": "Tokyo Ohka Kogyo",
-      "sub_industry": "Electronic Comp",
-      "sector": "Info Tech",
-      "close": 48.714,
-      "hotness": -0.623,
-      "ret_60": -0.039,
-      "pct_high_250": 0.677,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 1,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 34,
-      "sub_hist": [
-        [
-          34,
-          "2C→4"
-        ],
-        [
-          69,
-          "2B→2C"
-        ],
-        [
-          71,
-          "2C→2B"
-        ]
+      "t34": null,
+      "fund_periods": [
+        "202608",
+        "202605",
+        "202602",
+        "202511"
       ],
-      "stage_days": 34,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4A",
-      "t34": null
+      "sales_yoy4": [
+        12.9,
+        12.7,
+        12.0,
+        10.5
+      ],
+      "profit_yoy4": [
+        3.1,
+        1.2,
+        4.3,
+        10.3
+      ],
+      "roe4": [
+        15.7,
+        14.9,
+        16.4,
+        15.9
+      ]
     },
     {
       "ticker": "UMC.US",
@@ -14238,7 +14090,7 @@
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 14.47,
-      "hotness": -0.624,
+      "hotness": -0.611,
       "ret_60": -0.362,
       "pct_high_250": 0.526,
       "ma_aligned": 0,
@@ -14295,12 +14147,42 @@
       ]
     },
     {
+      "ticker": "5801.JP",
+      "name": "Furukawa Electric",
+      "sub_industry": "Electrical Equip & Parts",
+      "sector": "Industrials",
+      "close": 13.08,
+      "hotness": -0.625,
+      "ret_60": -0.415,
+      "pct_high_250": 0.351,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 31,
+      "sub_hist": [
+        [
+          31,
+          "2C→4"
+        ]
+      ],
+      "stage_days": 31,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4A",
+      "t34": null
+    },
+    {
       "ticker": "NVO.US",
       "name": "Novo Nordisk",
       "sub_industry": "Drug Mfr - General",
       "sector": "Health Care",
       "close": 41.58,
-      "hotness": -0.653,
+      "hotness": -0.631,
       "ret_60": -0.067,
       "pct_high_250": 0.682,
       "ma_aligned": 0,
@@ -14360,12 +14242,50 @@
       ]
     },
     {
+      "ticker": "6146.JP",
+      "name": "DIS",
+      "sub_industry": "Semiconductor Equip & Mat",
+      "sector": "Info Tech",
+      "close": 284.0,
+      "hotness": -0.643,
+      "ret_60": -0.15,
+      "pct_high_250": 0.519,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 2,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 61,
+      "sub_hist": [
+        [
+          61,
+          "2C→4"
+        ],
+        [
+          289,
+          "1+→2C"
+        ],
+        [
+          296,
+          "4+→1+"
+        ]
+      ],
+      "stage_days": 61,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": null
+    },
+    {
       "ticker": "COIN.US",
       "name": "Coinba",
       "sub_industry": "Fin Data & Stock Exchanges",
       "sector": "Financials",
       "close": 97.38,
-      "hotness": -0.656,
+      "hotness": -0.644,
       "ret_60": -0.443,
       "pct_high_250": 0.351,
       "ma_aligned": 0,
@@ -14422,33 +14342,41 @@
       ]
     },
     {
-      "ticker": "5801.JP",
-      "name": "Furukawa Electric",
-      "sub_industry": "Electrical Equip & Parts",
-      "sector": "Industrials",
-      "close": 14.132,
-      "hotness": -0.662,
-      "ret_60": -0.392,
-      "pct_high_250": 0.379,
+      "ticker": "4186.JP",
+      "name": "Tokyo Ohka Kogyo",
+      "sub_industry": "Electronic Comp",
+      "sector": "Info Tech",
+      "close": 46.026,
+      "hotness": -0.672,
+      "ret_60": -0.089,
+      "pct_high_250": 0.64,
       "ma_aligned": 0,
       "days_below_ma10": 0,
       "sata_d": 0,
-      "sata_w": 1,
+      "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 30,
+      "sub_days": 35,
       "sub_hist": [
         [
-          30,
+          35,
           "2C→4"
+        ],
+        [
+          70,
+          "2B→2C"
+        ],
+        [
+          72,
+          "2C→2B"
         ]
       ],
-      "stage_days": 30,
+      "stage_days": 35,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
-      "sub_v1": "4A",
+      "sub_v1": "4B",
       "t34": null
     },
     {
@@ -14457,7 +14385,7 @@
       "sub_industry": "Agricultural Inputs",
       "sector": "Mat",
       "close": 69.26,
-      "hotness": -0.717,
+      "hotness": -0.708,
       "ret_60": -0.135,
       "pct_high_250": 0.845,
       "ma_aligned": 0,
@@ -14514,74 +14442,12 @@
       ]
     },
     {
-      "ticker": "LDOS.US",
-      "name": "Leidos",
-      "sub_industry": "Info Tech Svc",
-      "sector": "Industrials",
-      "close": 140.83,
-      "hotness": -0.72,
-      "ret_60": 0.103,
-      "pct_high_250": 0.717,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 8,
-      "sata_w": 9,
-      "stage": "2",
-      "sub": "2C",
-      "sub_days": 10,
-      "sub_hist": [
-        [
-          10,
-          "4→2C"
-        ],
-        [
-          22,
-          "4+→4"
-        ],
-        [
-          37,
-          "4→4+"
-        ]
-      ],
-      "stage_days": 10,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "t34": null,
-      "fund_periods": [
-        "202607",
-        "202604",
-        "202601",
-        "202510"
-      ],
-      "sales_yoy4": [
-        7.2,
-        3.7,
-        -3.6,
-        6.7
-      ],
-      "profit_yoy4": [
-        -9.5,
-        -9.6,
-        15.1,
-        0.8
-      ],
-      "roe4": [
-        6.9,
-        6.6,
-        6.7,
-        7.7
-      ]
-    },
-    {
       "ticker": "INTU.US",
       "name": "Intuit",
       "sub_industry": "Software - Appl",
       "sector": "Info Tech",
       "close": 272.51,
-      "hotness": -0.726,
+      "hotness": -0.711,
       "ret_60": -0.128,
       "pct_high_250": 0.408,
       "ma_aligned": 0,
@@ -14638,12 +14504,74 @@
       ]
     },
     {
+      "ticker": "LDOS.US",
+      "name": "Leidos",
+      "sub_industry": "Info Tech Svc",
+      "sector": "Industrials",
+      "close": 140.83,
+      "hotness": -0.714,
+      "ret_60": 0.103,
+      "pct_high_250": 0.717,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 8,
+      "sata_w": 9,
+      "stage": "2",
+      "sub": "2C",
+      "sub_days": 10,
+      "sub_hist": [
+        [
+          10,
+          "4→2C"
+        ],
+        [
+          22,
+          "4+→4"
+        ],
+        [
+          37,
+          "4→4+"
+        ]
+      ],
+      "stage_days": 10,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "t34": null,
+      "fund_periods": [
+        "202607",
+        "202604",
+        "202601",
+        "202510"
+      ],
+      "sales_yoy4": [
+        7.2,
+        3.7,
+        -3.6,
+        6.7
+      ],
+      "profit_yoy4": [
+        -9.5,
+        -9.6,
+        15.1,
+        0.8
+      ],
+      "roe4": [
+        6.9,
+        6.6,
+        6.7,
+        7.7
+      ]
+    },
+    {
       "ticker": "ALNY.US",
       "name": "Alnylam",
       "sub_industry": "Biotech",
       "sector": "Health Care",
       "close": 176.94,
-      "hotness": -0.73,
+      "hotness": -0.716,
       "ret_60": -0.314,
       "pct_high_250": 0.386,
       "ma_aligned": 0,
@@ -14705,7 +14633,7 @@
       "sub_industry": "Other Indl Metals & Mining",
       "sector": "Mat",
       "close": 10.23,
-      "hotness": -0.738,
+      "hotness": -0.731,
       "ret_60": -0.337,
       "pct_high_250": 0.59,
       "ma_aligned": 0,
@@ -14762,80 +14690,12 @@
       ]
     },
     {
-      "ticker": "7911.JP",
-      "name": "TOPPAN",
-      "sub_industry": "Conglomerates",
-      "sector": "Industrials",
-      "close": 12.056,
-      "hotness": -0.747,
-      "ret_60": -0.207,
-      "pct_high_250": 0.675,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 34,
-      "sub_hist": [
-        [
-          34,
-          "3→4"
-        ],
-        [
-          35,
-          "3-→3"
-        ],
-        [
-          38,
-          "2C→3-"
-        ]
-      ],
-      "stage_days": 34,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": 34
-    },
-    {
-      "ticker": "6361.JP",
-      "name": "Ebara",
-      "sub_industry": "Specialty Indl Mach",
-      "sector": "Industrials",
-      "close": 24.08,
-      "hotness": -0.753,
-      "ret_60": -0.111,
-      "pct_high_250": 0.575,
-      "ma_aligned": 0,
-      "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 1,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 55,
-      "sub_hist": [
-        [
-          55,
-          "2C→4"
-        ]
-      ],
-      "stage_days": 55,
-      "prov": false,
-      "t12": null,
-      "marks": [],
-      "stage_v1": "4",
-      "sub_v1": "4B",
-      "t34": null
-    },
-    {
       "ticker": "POWL.US",
       "name": "Powell Industries",
       "sub_industry": "Electrical Equip & Parts",
       "sector": "Industrials",
       "close": 183.13,
-      "hotness": -0.773,
+      "hotness": -0.761,
       "ret_60": 0.017,
       "pct_high_250": 0.569,
       "ma_aligned": 0,
@@ -14897,7 +14757,7 @@
       "sub_industry": "Electronic Comp",
       "sector": "Info Tech",
       "close": 119.63,
-      "hotness": -0.778,
+      "hotness": -0.764,
       "ret_60": -0.288,
       "pct_high_250": 0.47,
       "ma_aligned": 0,
@@ -14959,7 +14819,7 @@
       "sub_industry": "Semiconductors",
       "sector": "Info Tech",
       "close": 179.63,
-      "hotness": -0.784,
+      "hotness": -0.766,
       "ret_60": -0.32,
       "pct_high_250": 0.409,
       "ma_aligned": 0,
@@ -15016,12 +14876,80 @@
       ]
     },
     {
+      "ticker": "7911.JP",
+      "name": "TOPPAN",
+      "sub_industry": "Conglomerates",
+      "sector": "Industrials",
+      "close": 11.42,
+      "hotness": -0.766,
+      "ret_60": -0.266,
+      "pct_high_250": 0.64,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 0,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 35,
+      "sub_hist": [
+        [
+          35,
+          "3→4"
+        ],
+        [
+          36,
+          "3-→3"
+        ],
+        [
+          39,
+          "2C→3-"
+        ]
+      ],
+      "stage_days": 35,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": 35
+    },
+    {
+      "ticker": "6361.JP",
+      "name": "Ebara",
+      "sub_industry": "Specialty Indl Mach",
+      "sector": "Industrials",
+      "close": 22.529,
+      "hotness": -0.811,
+      "ret_60": -0.173,
+      "pct_high_250": 0.539,
+      "ma_aligned": 0,
+      "days_below_ma10": 0,
+      "sata_d": 0,
+      "sata_w": 1,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 56,
+      "sub_hist": [
+        [
+          56,
+          "2C→4"
+        ]
+      ],
+      "stage_days": 56,
+      "prov": false,
+      "t12": null,
+      "marks": [],
+      "stage_v1": "4",
+      "sub_v1": "4B",
+      "t34": null
+    },
+    {
       "ticker": "CCJ.US",
       "name": "Came",
       "sub_industry": "Uranium",
       "sector": "Energy",
       "close": 68.07,
-      "hotness": -0.874,
+      "hotness": -0.866,
       "ret_60": -0.32,
       "pct_high_250": 0.509,
       "ma_aligned": 0,
@@ -15082,70 +15010,70 @@
       "name": "Nidec",
       "sub_industry": "Specialty Indl Mach",
       "sector": "Industrials",
-      "close": 10.293,
-      "hotness": -0.903,
-      "ret_60": -0.332,
-      "pct_high_250": 0.571,
+      "close": 9.862,
+      "hotness": -0.873,
+      "ret_60": -0.357,
+      "pct_high_250": 0.548,
       "ma_aligned": 0,
-      "days_below_ma10": 0,
+      "days_below_ma10": 1,
       "sata_d": 0,
-      "sata_w": 1,
+      "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 37,
+      "sub_days": 38,
       "sub_hist": [
         [
-          37,
+          38,
           "3-→4"
         ],
         [
-          46,
+          47,
           "2C→3-"
         ],
         [
-          129,
+          130,
           "2A→2C"
         ]
       ],
-      "stage_days": 37,
+      "stage_days": 38,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
       "sub_v1": "4B",
-      "t34": 37
+      "t34": 38
     },
     {
       "ticker": "3436.JP",
       "name": "SUM",
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
-      "close": 15.515,
-      "hotness": -0.908,
-      "ret_60": -0.201,
-      "pct_high_250": 0.47,
+      "close": 13.939,
+      "hotness": -0.921,
+      "ret_60": -0.287,
+      "pct_high_250": 0.423,
       "ma_aligned": 0,
       "days_below_ma10": 0,
       "sata_d": 2,
       "sata_w": 1,
       "stage": "4",
       "sub": "4",
-      "sub_days": 8,
+      "sub_days": 9,
       "sub_hist": [
         [
-          8,
+          9,
           "2C→4"
         ],
         [
-          24,
+          25,
           "3-→2C"
         ],
         [
-          34,
+          35,
           "2C→3-"
         ]
       ],
-      "stage_days": 8,
+      "stage_days": 9,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -15159,7 +15087,7 @@
       "sub_industry": "Capital Markets",
       "sector": "Financials",
       "close": 13.17,
-      "hotness": -0.942,
+      "hotness": -0.927,
       "ret_60": -0.456,
       "pct_high_250": 0.326,
       "ma_aligned": 0,
@@ -15220,28 +15148,28 @@
       "name": "Sumitomo Electric",
       "sub_industry": "Auto Parts",
       "sector": "Consumer Discretionary",
-      "close": 9.899,
-      "hotness": -0.952,
-      "ret_60": -0.255,
-      "pct_high_250": 0.46,
+      "close": 9.579,
+      "hotness": -0.935,
+      "ret_60": -0.26,
+      "pct_high_250": 0.446,
       "ma_aligned": 0,
       "days_below_ma10": 0,
-      "sata_d": 0,
-      "sata_w": 0,
+      "sata_d": 1,
+      "sata_w": 1,
       "stage": "4",
       "sub": "4",
-      "sub_days": 36,
+      "sub_days": 37,
       "sub_hist": [
         [
-          36,
+          37,
           "2C→4"
         ],
         [
-          296,
+          297,
           "2B→2C"
         ]
       ],
-      "stage_days": 36,
+      "stage_days": 37,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -15255,7 +15183,7 @@
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 60.13,
-      "hotness": -0.983,
+      "hotness": -0.969,
       "ret_60": -0.047,
       "pct_high_250": 0.4,
       "ma_aligned": 0,
@@ -15316,34 +15244,34 @@
       "name": "SCREEN",
       "sub_industry": "Semiconductor Equip & Mat",
       "sector": "Info Tech",
-      "close": 52.207,
-      "hotness": -1.051,
-      "ret_60": -0.358,
-      "pct_high_250": 0.433,
+      "close": 47.9,
+      "hotness": -1.109,
+      "ret_60": -0.402,
+      "pct_high_250": 0.398,
       "ma_aligned": 0,
       "days_below_ma10": 0,
       "sata_d": 0,
       "sata_w": 0,
       "stage": "4",
       "sub": "4",
-      "sub_days": 12,
+      "sub_days": 13,
       "sub_hist": [
         [
-          12,
+          13,
           "3-→4"
         ],
         [
-          22,
+          23,
           "2C→3-"
         ]
       ],
-      "stage_days": 12,
+      "stage_days": 13,
       "prov": false,
       "t12": null,
       "marks": [],
       "stage_v1": "4",
       "sub_v1": "4A",
-      "t34": 12
+      "t34": 13
     },
     {
       "ticker": "CRCL.US",
@@ -15351,7 +15279,7 @@
       "sub_industry": "Capital Markets",
       "sector": "Financials",
       "close": 45.61,
-      "hotness": -1.152,
+      "hotness": -1.137,
       "ret_60": -0.51,
       "pct_high_250": 0.343,
       "ma_aligned": 0,
@@ -15413,7 +15341,7 @@
       "sub_industry": "Aluminum",
       "sector": "Mat",
       "close": 36.92,
-      "hotness": -1.2,
+      "hotness": -1.186,
       "ret_60": -0.27,
       "pct_high_250": 0.443,
       "ma_aligned": 0,
@@ -15474,32 +15402,32 @@
       "name": "Yaskawa",
       "sub_industry": "Electrical Equip & Parts",
       "sector": "Industrials",
-      "close": 24.198,
-      "hotness": -1.266,
-      "ret_60": -0.13,
-      "pct_high_250": 0.512,
+      "close": 22.808,
+      "hotness": -1.287,
+      "ret_60": -0.183,
+      "pct_high_250": 0.484,
       "ma_aligned": 0,
       "days_below_ma10": 0,
       "sata_d": 0,
       "sata_w": 1,
       "stage": "4",
       "sub": "4",
-      "sub_days": 62,
+      "sub_days": 63,
       "sub_hist": [
         [
-          62,
+          63,
           "2C→4"
         ],
         [
-          86,
+          87,
           "3-→2C"
         ],
         [
-          95,
+          96,
           "2C→3-"
         ]
       ],
-      "stage_days": 62,
+      "stage_days": 63,
       "prov": false,
       "t12": null,
       "marks": [],
@@ -15513,7 +15441,7 @@
       "sub_industry": "Comm Equip",
       "sector": "Info Tech",
       "close": 30.39,
-      "hotness": -1.328,
+      "hotness": -1.308,
       "ret_60": -0.513,
       "pct_high_250": 0.228,
       "ma_aligned": 0,
@@ -15575,7 +15503,7 @@
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 32.15,
-      "hotness": -1.516,
+      "hotness": -1.5,
       "ret_60": -0.312,
       "pct_high_250": 0.246,
       "ma_aligned": 0,
@@ -15637,7 +15565,7 @@
       "sub_industry": "Aero & Def",
       "sector": "Industrials",
       "close": 108.66,
-      "hotness": -1.59,
+      "hotness": -1.579,
       "ret_60": -0.228,
       "pct_high_250": 0.277,
       "ma_aligned": 0,
@@ -15699,7 +15627,7 @@
       "sub_industry": "Utilities - Independent Po…",
       "sector": "Utilities",
       "close": 22.72,
-      "hotness": -1.654,
+      "hotness": -1.639,
       "ret_60": -0.466,
       "pct_high_250": 0.216,
       "ma_aligned": 0,
@@ -15761,7 +15689,7 @@
       "sub_industry": "Specialty Indl Mach",
       "sector": "Industrials",
       "close": 3.91,
-      "hotness": -1.742,
+      "hotness": -1.721,
       "ret_60": -0.638,
       "pct_high_250": 0.181,
       "ma_aligned": 0,
