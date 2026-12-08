@@ -1,0 +1,26 @@
+2026-12-08 01:51:05,551 
+1 Failed download:
+2026-12-08 01:51:05,551 ['9888.HK']: OperationalError('database is locked')
+2026-12-08 01:52:01,088 VIPS.HK scan failed: 'date'
+2026-12-08 01:52:01,090 0PDD.HK scan failed: 'date'
+2026-12-08 01:52:13,865 00AS.HK scan failed: 'date'
+2026-12-08 01:52:20,280 0CHA.HK scan failed: 'date'
+2026-12-08 01:52:26,660 0TAL.HK scan failed: 'date'
+2026-12-08 01:52:27,391 ATAT.HK scan failed: 'date'
+2026-12-08 01:53:25,057 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 3588.HK"}}}
+2026-12-08 01:53:25,476 $3588.HK: possibly delisted; no timezone found
+2026-12-08 01:53:25,476 
+1 Failed download:
+2026-12-08 01:53:25,476 ['3588.HK']: possibly delisted; no timezone found
+2026-12-08 01:53:25,479 3588.HK scan failed: 'date'
+2026-12-08 01:54:01,574 HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","description":"Quote not found for symbol: 1558.HK"}}}
+2026-12-08 01:54:01,819 $1558.HK: possibly delisted; no timezone found
+2026-12-08 01:54:01,820 
+1 Failed download:
+2026-12-08 01:54:01,820 ['1558.HK']: possibly delisted; no timezone found
+2026-12-08 01:54:50,117 0YMM.HK scan failed: 'date'
+2026-12-08 01:55:18,225 VNET.HK scan failed: 'date'
+2026-12-08 01:55:55,310 $9666.HK: possibly delisted; no timezone found
+2026-12-08 01:55:55,311 
+1 Failed download:
+2026-12-08 01:55:55,311 ['9666.HK']: possibly delisted; no timezone found
