@@ -1,0 +1,21 @@
+2026-12-21 21:01:22,980 VIPS.HK scan failed: 'date'
+2026-12-21 21:01:22,981 0PDD.HK scan failed: 'date'
+2026-12-21 21:01:34,588 00AS.HK scan failed: 'date'
+2026-12-21 21:01:40,284 0CHA.HK scan failed: 'date'
+2026-12-21 21:01:46,270 0TAL.HK scan failed: 'date'
+2026-12-21 21:01:46,572 ATAT.HK scan failed: 'date'
+2026-12-21 21:02:39,734 $3588.HK: possibly delisted; no timezone found
+2026-12-21 21:02:39,735 
+1 Failed download:
+2026-12-21 21:02:39,735 ['3588.HK']: possibly delisted; no timezone found
+2026-12-21 21:02:39,738 3588.HK scan failed: 'date'
+2026-12-21 21:03:10,857 $1558.HK: possibly delisted; no timezone found
+2026-12-21 21:03:10,858 
+1 Failed download:
+2026-12-21 21:03:10,858 ['1558.HK']: possibly delisted; no timezone found
+2026-12-21 21:03:53,257 0YMM.HK scan failed: 'date'
+2026-12-21 21:04:17,786 VNET.HK scan failed: 'date'
+2026-12-21 21:04:50,689 $9666.HK: possibly delisted; no timezone found
+2026-12-21 21:04:50,689 
+1 Failed download:
+2026-12-21 21:04:50,690 ['9666.HK']: possibly delisted; no timezone found
