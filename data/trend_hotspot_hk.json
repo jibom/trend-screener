@@ -6,7 +6,7 @@
     "2C",
     "1+"
   ],
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "hottest_sub": "中国银行",
   "part1": {
     "sub_industries": [
@@ -1044,18 +1044,18 @@
       "ret_60": 0.6
     },
     {
-      "sub_industry": "中国银行",
-      "n": 11,
-      "rs": 23.7,
-      "rs_1w": 2.4,
-      "ret_60": 6.2
-    },
-    {
       "sub_industry": "航运港口",
       "n": 9,
       "rs": 30.2,
       "rs_1w": 2.4,
       "ret_60": 9.9
+    },
+    {
+      "sub_industry": "中国银行",
+      "n": 11,
+      "rs": 23.7,
+      "rs_1w": 2.4,
+      "ret_60": 6.2
     },
     {
       "sub_industry": "汽车",
@@ -1072,11 +1072,11 @@
       "ret_60": -28.8
     },
     {
-      "sub_industry": "香港银行",
-      "n": 4,
-      "rs": 5.8,
+      "sub_industry": "石油",
+      "n": 5,
+      "rs": 11.2,
       "rs_1w": 1.0,
-      "ret_60": -19.3
+      "ret_60": -2.5
     },
     {
       "sub_industry": "互联网药店",
@@ -1086,11 +1086,11 @@
       "ret_60": -7.3
     },
     {
-      "sub_industry": "石油",
-      "n": 5,
-      "rs": 11.2,
+      "sub_industry": "香港银行",
+      "n": 4,
+      "rs": 5.8,
       "rs_1w": 1.0,
-      "ret_60": -2.5
+      "ret_60": -19.3
     },
     {
       "sub_industry": "机器人产业链",
@@ -1100,18 +1100,18 @@
       "ret_60": -2.5
     },
     {
-      "sub_industry": "耐用品-家电",
-      "n": 3,
-      "rs": 27.1,
-      "rs_1w": 0.3,
-      "ret_60": 6.8
-    },
-    {
       "sub_industry": "保险",
       "n": 9,
       "rs": -1.9,
       "rs_1w": 0.3,
       "ret_60": -9.0
+    },
+    {
+      "sub_industry": "耐用品-家电",
+      "n": 3,
+      "rs": 27.1,
+      "rs_1w": 0.3,
+      "ret_60": 6.8
     },
     {
       "sub_industry": "综合企业",
@@ -1121,18 +1121,18 @@
       "ret_60": -1.1
     },
     {
-      "sub_industry": "美妆个护",
-      "n": 5,
-      "rs": -2.6,
-      "rs_1w": 0.1,
-      "ret_60": 10.5
-    },
-    {
       "sub_industry": "互联网",
       "n": 24,
       "rs": -13.9,
       "rs_1w": 0.1,
       "ret_60": -8.1
+    },
+    {
+      "sub_industry": "美妆个护",
+      "n": 5,
+      "rs": -2.6,
+      "rs_1w": 0.1,
+      "ret_60": 10.5
     }
   ],
   "part1c1": [
@@ -11793,7 +11793,7 @@
           "2A→2C"
         ]
       ],
-      "stage_days": 559,
+      "stage_days": 558,
       "prov": false,
       "sector_v1": 0.333,
       "t12": null,
@@ -12311,7 +12311,7 @@
           "2C→2A"
         ]
       ],
-      "stage_days": 559,
+      "stage_days": 558,
       "prov": false,
       "sector_v1": 0.333,
       "t12": null,
@@ -16968,6 +16968,69 @@
       ]
     },
     {
+      "ticker": "1044.HK",
+      "name": "恒安国际",
+      "sub_industry": "美妆个护",
+      "sector": "Consumer Staples",
+      "close": 21.98,
+      "hotness": 0.456,
+      "ret_60": 0.12,
+      "pct_high_250": 0.798,
+      "ma_aligned": 1,
+      "days_below_ma10": 0,
+      "sata_d": 5,
+      "sata_w": 5,
+      "stage": "4",
+      "sub": "4",
+      "sub_days": 1,
+      "sub_hist": [
+        [
+          1,
+          "4+→4"
+        ],
+        [
+          3,
+          "4→4+"
+        ],
+        [
+          7,
+          "4+→4"
+        ]
+      ],
+      "stage_days": 153,
+      "prov": false,
+      "sector_v1": 0.189,
+      "t12": null,
+      "t34": null,
+      "marks": [],
+      "stage_v1": "1",
+      "sub_v1": "1",
+      "fund_periods": [
+        "202606",
+        "202512",
+        "202506",
+        "202412"
+      ],
+      "sales_yoy4": [
+        -6.1,
+        1.8,
+        -0.2,
+        -4.6
+      ],
+      "profit_yoy4": [
+        -7.7,
+        10.3,
+        -2.5,
+        -18.2
+      ],
+      "roe4": [
+        5.8,
+        11.6,
+        6.4,
+        11.0
+      ]
+    },
+    {
       "ticker": "9618.HK",
       "name": "京东集团-SW",
       "sub_industry": "互联网",
@@ -17031,69 +17094,6 @@
         2.7,
         10.3,
         10.5
-      ]
-    },
-    {
-      "ticker": "1044.HK",
-      "name": "恒安国际",
-      "sub_industry": "美妆个护",
-      "sector": "Consumer Staples",
-      "close": 21.98,
-      "hotness": 0.456,
-      "ret_60": 0.12,
-      "pct_high_250": 0.798,
-      "ma_aligned": 1,
-      "days_below_ma10": 0,
-      "sata_d": 5,
-      "sata_w": 5,
-      "stage": "4",
-      "sub": "4",
-      "sub_days": 1,
-      "sub_hist": [
-        [
-          1,
-          "4+→4"
-        ],
-        [
-          3,
-          "4→4+"
-        ],
-        [
-          7,
-          "4+→4"
-        ]
-      ],
-      "stage_days": 153,
-      "prov": false,
-      "sector_v1": 0.189,
-      "t12": null,
-      "t34": null,
-      "marks": [],
-      "stage_v1": "1",
-      "sub_v1": "1",
-      "fund_periods": [
-        "202606",
-        "202512",
-        "202506",
-        "202412"
-      ],
-      "sales_yoy4": [
-        -6.1,
-        1.8,
-        -0.2,
-        -4.6
-      ],
-      "profit_yoy4": [
-        -7.7,
-        10.3,
-        -2.5,
-        -18.2
-      ],
-      "roe4": [
-        5.8,
-        11.6,
-        6.4,
-        11.0
       ]
     },
     {
@@ -17617,7 +17617,7 @@
       "sub_industry": "快递",
       "sector": "Industrials",
       "close": 166.0,
-      "hotness": 0.401,
+      "hotness": 0.402,
       "ret_60": 0.075,
       "pct_high_250": 0.814,
       "ma_aligned": 0,
@@ -20982,7 +20982,7 @@
       "sub_industry": "电子",
       "sector": "Information Technology",
       "close": 437.6,
-      "hotness": 0.127,
+      "hotness": 0.123,
       "ret_60": -0.587,
       "pct_high_250": 0.345,
       "ma_aligned": 0,
@@ -22499,7 +22499,7 @@
       "sub_industry": "互联网",
       "sector": "Communication Services",
       "close": 21.96,
-      "hotness": 0.012,
+      "hotness": 0.013,
       "ret_60": 0.098,
       "pct_high_250": 0.504,
       "ma_aligned": 0,
@@ -26172,7 +26172,7 @@
           "2B→2C"
         ]
       ],
-      "stage_days": 236,
+      "stage_days": 235,
       "prov": false,
       "sector_v1": 0.197,
       "t12": null,
