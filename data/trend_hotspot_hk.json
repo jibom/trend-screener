@@ -6,7 +6,7 @@
     "2C",
     "1+"
   ],
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "hottest_sub": "中国银行",
   "part1": {
     "sub_industries": [
@@ -687,7 +687,7 @@
         "share_5d": 8.62,
         "share5_pctile200": 5.0,
         "ret_60": -0.328,
-        "composite": -1.205,
+        "composite": -1.206,
         "sector": "Information Technology"
       },
       {
@@ -883,7 +883,7 @@
         "share_5d": 4.75,
         "share5_pctile200": 23.5,
         "ret_60": -0.186,
-        "composite": -1.031
+        "composite": -1.03
       }
     ]
   },
@@ -10656,7 +10656,7 @@
           "2A→2C"
         ]
       ],
-      "stage_days": 558,
+      "stage_days": 557,
       "prov": false,
       "sector_v1": 0.333,
       "t12": null,
@@ -10911,7 +10911,7 @@
           "2C→2A"
         ]
       ],
-      "stage_days": 558,
+      "stage_days": 557,
       "prov": false,
       "sector_v1": 0.333,
       "t12": null,
@@ -14886,7 +14886,7 @@
       "hotness": 0.534,
       "ret_60": 0.026,
       "pct_high_250": 0.972,
-      "ma_aligned": 0,
+      "ma_aligned": 1,
       "days_below_ma10": 0,
       "sata_d": 9,
       "sata_w": 8,
@@ -20879,7 +20879,7 @@
       "sub_industry": "电子",
       "sector": "Information Technology",
       "close": 423.0,
-      "hotness": 0.014,
+      "hotness": 0.01,
       "ret_60": -0.608,
       "pct_high_250": 0.334,
       "ma_aligned": 0,
@@ -22008,7 +22008,7 @@
       "sub_industry": "汽车",
       "sector": "Consumer Discretionary",
       "close": 26.16,
-      "hotness": -0.101,
+      "hotness": -0.1,
       "ret_60": 0.139,
       "pct_high_250": 0.581,
       "ma_aligned": 0,
@@ -22890,7 +22890,7 @@
       "sub_industry": "互联网",
       "sector": "Communication Services",
       "close": 98.05,
-      "hotness": -0.157,
+      "hotness": -0.156,
       "ret_60": -0.154,
       "pct_high_250": 0.349,
       "ma_aligned": 0,
@@ -25467,7 +25467,7 @@
           "2B→2C"
         ]
       ],
-      "stage_days": 235,
+      "stage_days": 234,
       "prov": false,
       "sector_v1": 0.197,
       "t12": null,
@@ -27107,7 +27107,7 @@
       "sub_industry": "消费服务",
       "sector": "Consumer Discretionary",
       "close": 9.47,
-      "hotness": -0.399,
+      "hotness": -0.398,
       "ret_60": 0.092,
       "pct_high_250": 0.783,
       "ma_aligned": 0,
